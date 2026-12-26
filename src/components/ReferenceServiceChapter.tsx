@@ -260,7 +260,7 @@ export function ReferenceServiceChapter({ service, compact = false }: { service:
             <div>
               <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.14em] text-[#4A5060]">{service.shortTitle} from {price}</p>
               <h3 className="mt-2 font-display text-[28px] font-bold tracking-[-0.02em] sm:text-[36px]">Start with a written scope.</h3>
-              <p className="mt-2 max-w-[52ch] text-[15.5px] leading-relaxed text-[#363D4E]">{service.pricingNote}. A direct reply within one business day. No obligation.</p>
+              <p className="mt-2 max-w-[52ch] text-[15.5px] leading-relaxed text-[#363D4E]">{service.pricingNote}. A direct reply within one business day. No obligation. Working with a smaller budget? Talk to us anyway. We are happy to listen and find a practical starting point.</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <Link href={`/quote?service=${encodeURIComponent(service.quoteOption)}`} className="btn-studio inline-flex min-h-[52px] items-center gap-2 rounded-full bg-[#111318] px-7 text-[15px] font-semibold text-white hover:bg-[#2447F9]">
