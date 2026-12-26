@@ -193,7 +193,11 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
 
           {/* Full-Width 3D Scroll-Tilting Interactive Product Stage */}
           <div className="mt-10 sm:mt-12">
-            <Tilt3DStage>{renderServicePreview(service.slug)}</Tilt3DStage>
+            {service.slug === "website-development" ? (
+              renderServicePreview(service.slug)
+            ) : (
+              <Tilt3DStage>{renderServicePreview(service.slug)}</Tilt3DStage>
+            )}
           </div>
         </div>
       </section>

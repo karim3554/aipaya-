@@ -120,10 +120,12 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
 
       {/* Full-bleed service scene: image fills the whole service area */}
       <Reveal variant="scale" className="mt-10 w-full">
-        <Tilt3DStage className="full-bleed-visual">
-          {service.slug === "website-development" ? (
+        {service.slug === "website-development" ? (
+          <div className="full-bleed-visual">
             <WebsiteBrowserComposition variant="hero" />
-          ) : (
+          </div>
+        ) : (
+        <Tilt3DStage className="full-bleed-visual">
           <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={img.hero} alt={img.alt} className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
@@ -134,8 +136,8 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
             </figcaption>
             <span className="absolute right-5 top-5 rounded-full bg-white/90 px-3.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-[#0C1220]">Concept interface</span>
           </figure>
-          )}
         </Tilt3DStage>
+        )}
       </Reveal>
 
       <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8">
