@@ -16,7 +16,7 @@ export function WebsiteBrowserComposition({
   if (variant !== "hero") return <WebsiteDetailComposition variant={variant} />;
 
   return (
-    <div className="relative flex h-full min-h-[460px] w-full items-center justify-center overflow-hidden bg-[#EEF3F8] px-4 py-10 sm:min-h-[560px] sm:px-10 lg:px-16">
+    <div className="relative h-full min-h-[460px] w-full overflow-hidden bg-white sm:min-h-[560px]">
       {/* quiet architectural grid, slate on off-white */}
       <div
         aria-hidden="true"
@@ -25,7 +25,7 @@ export function WebsiteBrowserComposition({
       {/* secondary window, controlled depth */}
       <div
         aria-hidden="true"
-        className="absolute right-[4%] top-[9%] hidden h-[58%] w-[34%] rotate-[1.2deg] overflow-hidden rounded-[14px] border border-slate-300/70 bg-white shadow-[0_30px_70px_-35px_rgba(15,35,65,0.35)] lg:block"
+        className="absolute right-0 top-0 hidden h-[42%] w-[30%] overflow-hidden border-b border-l border-slate-300/70 bg-white lg:block"
       >
         <div className="flex h-8 items-center gap-1.5 border-b border-slate-200 bg-[#F8FAFC] px-3">
           <span className="h-2 w-2 rounded-full bg-slate-300" />
@@ -38,7 +38,7 @@ export function WebsiteBrowserComposition({
       </div>
 
       {/* main browser window */}
-      <figure className="relative z-10 w-full max-w-[1060px] overflow-hidden rounded-[16px] border border-slate-300/80 bg-white shadow-[0_45px_100px_-45px_rgba(15,35,65,0.45)]">
+      <figure className="relative z-10 flex h-full min-h-[460px] w-full flex-col overflow-hidden bg-white sm:min-h-[560px]">
         <div className="flex items-center gap-3 border-b border-slate-200 bg-[#F8FAFC] px-4 py-3 sm:px-5">
           <span className="flex gap-1.5" aria-hidden="true">
             <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
@@ -52,7 +52,7 @@ export function WebsiteBrowserComposition({
           <span className="hidden font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400 sm:block">Concept</span>
         </div>
 
-        <div className="grid lg:grid-cols-[42%_58%]">
+        <div className="grid flex-1 lg:grid-cols-[42%_58%]">
           <div className="flex flex-col justify-between bg-[#FBFCFE] p-6 sm:p-9 lg:p-11">
             <div>
               <div className="flex items-center justify-between">
@@ -125,8 +125,8 @@ function WebsiteDetailComposition({ variant }: { variant: "projects" | "studio" 
   }[variant];
 
   return (
-    <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EEF3F8] p-4 sm:p-6">
-      <div className="flex h-full flex-col overflow-hidden rounded-[12px] border border-slate-300/80 bg-white shadow-[0_30px_65px_-35px_rgba(15,35,65,0.4)]">
+    <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+      <div className="flex h-full w-full flex-col overflow-hidden bg-white">
         <div className="flex items-center gap-2 border-b border-slate-200 bg-[#F8FAFC] px-3.5 py-2.5">
           <span className="h-2 w-2 rounded-full bg-slate-300" />
           <span className="h-2 w-2 rounded-full bg-slate-300" />
