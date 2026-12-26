@@ -3,43 +3,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { SERVICES } from "@/data/services";
 import { getServiceTheme } from "@/data/serviceThemes";
-import { EditorialServiceVisual } from "@/components/EditorialServiceVisuals";
+import { ReferenceServiceChapter } from "@/components/ReferenceServiceChapter";
 import { breadcrumbSchema, JsonLd } from "@/components/JsonLd";
 import { Reveal } from "@/components/Reveal";
 import { MonumentTitle } from "@/components/MonumentTitle";
 import { MagneticCtaButton } from "@/components/MagneticCtaButton";
-import { Tilt3DStage, Fan3DShowcase } from "@/components/Service3DMotion";
-import { SERVICE_SPLIT_TITLES, getServiceFanCards } from "@/components/ServiceFanCards";
-
-const CHAPTER_OUTCOMES: Record<string, string> = {
-  "website-development":
-    "Websites designed to earn immediate trust, load cleanly on every screen, and turn visitors into direct inquiries.",
-  "web-application-development":
-    "Custom cloud platforms, client portals, and internal dashboards built around how your business actually operates.",
-  "desktop-application-development":
-    "Fast Windows and macOS software built for daily operational speed, large local files, and reliable offline work.",
-  "mobile-app-development":
-    "Intuitive iOS and Android apps engineered for everyday usability, reliable sync, and smooth store launches.",
-  "ai-business-automation":
-    "Practical AI assistants and automated workflows that remove repetitive triage while keeping your team in control.",
-  "ai-video-creative-production":
-    "Art-directed commercial films, product promos, and social ad assets mastered for every channel without traditional shoot overhead.",
-};
-
-const CHAPTER_PASTEL_SURFACES: Record<string, string> = {
-  "website-development":
-    "bg-[linear-gradient(155deg,#FAF8F3_0%,#FFF4EC_100%)]",
-  "web-application-development":
-    "bg-[linear-gradient(155deg,#F4F8FF_0%,#EAF2FF_100%)]",
-  "desktop-application-development":
-    "bg-[linear-gradient(155deg,#F2FBF7_0%,#E6F7EF_100%)]",
-  "mobile-app-development":
-    "bg-[linear-gradient(155deg,#F8F5FF_0%,#F1ECFF_100%)]",
-  "ai-business-automation":
-    "bg-[linear-gradient(155deg,#FEFCF3_0%,#FAF5E4_100%)]",
-  "ai-video-creative-production":
-    "bg-[linear-gradient(155deg,#FFF6F6_0%,#FDEEEF_100%)]",
-};
+import { SERVICE_SPLIT_TITLES } from "@/components/ServiceFanCards";
 
 export const metadata: Metadata = {
   title: "Services — Web, Software, Mobile, AI Automation & AI Video",
@@ -49,13 +18,6 @@ export const metadata: Metadata = {
 };
 
 export default function ServicesPage() {
-  const crossAgencyCards = SERVICES.map((service) => ({
-    ...getServiceFanCards(service.slug)[0],
-    id: `fan-${service.slug}`,
-    tag: service.number,
-    title: service.shortTitle,
-  }));
-
   return (
     <>
       <JsonLd
@@ -174,175 +136,9 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* 2. Six Unified Full-Width Pastel Service Chapters (01–06) */}
-      {SERVICES.map((service) => {
-        const theme = getServiceTheme(service.slug);
-        const split = SERVICE_SPLIT_TITLES[service.slug] ?? {
-          bold: service.shortTitle,
-          italic: "",
-          accent: theme.accent,
-        };
-        const accentColor = split.accent;
-        const outcomeCopy = CHAPTER_OUTCOMES[service.slug] ?? service.headline;
-        const surfaceClass =
-          CHAPTER_PASTEL_SURFACES[service.slug] ??
-          "bg-[linear-gradient(155deg,#FAF8F3_0%,#FFF4EC_100%)]";
-        const priceAmount = service.startingPrice.replace(/^Starting from\s+/i, "");
-        const timelineWindow = service.timelineRange.replace(/^Estimated\s+/i, "");
-
-        return (
-          <section
-            key={service.slug}
-            id={service.slug}
-            className={`scroll-mt-[104px] overflow-x-clip border-b border-[#111318]/10 py-20 text-[#0C1220] sm:py-24 lg:py-28 ${surfaceClass}`}
-          >
-            <div className="mx-auto w-full max-w-[1420px] px-5 sm:px-8">
-              <article className="flex flex-col">
-                {/* Top Editorial Header Band */}
-                <Reveal variant="up">
-                  <div className="flex flex-col">
-                    <p
-                      style={{ color: accentColor }}
-                      className="inline-flex items-center gap-2.5 font-mono text-[12px] font-semibold uppercase tracking-[0.14em] sm:text-[13px]"
-                    >
-                      <span
-                        style={{ backgroundColor: accentColor }}
-                        className="h-1.5 w-1.5 shrink-0 rounded-full"
-                        aria-hidden="true"
-                      />
-                      <span>
-                        Service {service.number} · {theme.disciplineTag}
-                      </span>
-                    </p>
-
-                    <h2
-                      style={{
-                        fontFamily:
-                          "var(--font-archivo-monument), var(--font-syne), system-ui, -apple-system, sans-serif",
-                      }}
-                      className="mt-3.5 font-monument text-[clamp(2.25rem,5.2vw,4.45rem)] font-black leading-[0.98] tracking-[-0.04em] text-[#0C1220]"
-                    >
-                      <span>{split.bold} </span>
-                      {split.italic ? (
-                        <em
-                          style={{
-                            color: accentColor,
-                            fontFamily: "var(--font-newsreader), Georgia, serif",
-                          }}
-                          className="font-normal italic tracking-[-0.015em]"
-                        >
-                          {split.italic}
-                        </em>
-                      ) : null}
-                    </h2>
-
-                    <p className="mt-4 max-w-[58ch] text-[17.5px] leading-[1.6] tracking-[-0.008em] text-[#363D4E] sm:text-[19px]">
-                      {outcomeCopy}
-                    </p>
-
-                    {/* Big Stat Row + Action Buttons */}
-                    <div className="mt-7 flex flex-col gap-6 border-y border-[#111318]/12 py-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-                      <div className="min-w-0">
-                        <dl className="grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 sm:gap-x-10">
-                          <div className="min-w-0">
-                            <dt className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#4A5060]">
-                              Starting from
-                            </dt>
-                            <dd className="mt-1 font-display text-[22px] font-bold leading-tight tracking-[-0.025em] text-[#0C1220] sm:text-[26px]">
-                              {priceAmount}
-                            </dd>
-                          </div>
-
-                          <div className="min-w-0">
-                            <dt className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#4A5060]">
-                              Delivered in
-                            </dt>
-                            <dd
-                              style={{ color: accentColor }}
-                              className="mt-1 font-display text-[19px] font-bold leading-tight tracking-[-0.02em] sm:text-[23px]"
-                            >
-                              {timelineWindow}
-                            </dd>
-                          </div>
-
-                          <div className="col-span-2 min-w-0 sm:col-span-1">
-                            <dt className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.12em] text-[#4A5060]">
-                              Direct response
-                            </dt>
-                            <dd className="mt-1 font-display text-[16.5px] font-bold leading-snug tracking-[-0.015em] text-[#0C1220] sm:text-[18.5px]">
-                              Reply within 1 business day
-                            </dd>
-                          </div>
-                        </dl>
-
-                        <p className="mt-3 text-[12.5px] font-medium leading-snug text-[#363D4E]/80">
-                          {service.pricingNote}
-                        </p>
-                      </div>
-
-                      <div className="flex flex-wrap items-center gap-3 lg:shrink-0 lg:justify-end">
-                        <Link
-                          href={`/services/${service.slug}`}
-                          className="group/cta inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-full bg-[#111318] px-7 text-[14.5px] font-semibold tracking-[-0.01em] text-white shadow-[0_14px_28px_-14px_rgba(17,19,24,0.48)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#2447F9] motion-reduce:transform-none motion-reduce:transition-none"
-                        >
-                          <span>Explore {service.shortTitle}</span>
-                          <ArrowRight
-                            className="h-4 w-4 transition-transform duration-200 group-hover/cta:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none"
-                            aria-hidden="true"
-                          />
-                        </Link>
-                        <Link
-                          href={`/quote?service=${encodeURIComponent(service.quoteOption)}`}
-                          className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#111318]/30 bg-white px-6 text-[14.5px] font-semibold tracking-[-0.01em] text-[#111318] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2447F9] hover:text-[#2447F9] motion-reduce:transform-none motion-reduce:transition-none"
-                        >
-                          <span>Get a Quick Estimate</span>
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
-                </Reveal>
-
-              </article>
-            </div>
-            {/* True full-bleed 3D stage: edge to edge, no container margins */}
-            <Reveal variant="scale" className="mt-10 w-full sm:mt-12">
-              <Tilt3DStage className="full-bleed-visual">
-                <EditorialServiceVisual slug={service.slug} surface="light" />
-              </Tilt3DStage>
-            </Reveal>
-            <div className="mx-auto w-full max-w-[1420px] px-5 sm:px-8">
-              <article className="flex flex-col">
-
-                {/* 3-Item Horizontal Deliverables Strip */}
-                <ul className="mt-7 grid grid-cols-1 gap-3 border-t border-[#111318]/10 pt-6 sm:grid-cols-3 sm:gap-6">
-                  {service.deliverables.slice(0, 3).map((item) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-2.5 text-[14.5px] leading-[1.5] text-[#1E2433]"
-                    >
-                      <span
-                        style={{ backgroundColor: accentColor }}
-                        className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full"
-                        aria-hidden="true"
-                      />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            </div>
-          </section>
-        );
-      })}
-
-      {/* Signature Sticky 3D Fan-Out Showcase */}
-      <Fan3DShowcase
-        kicker="One studio, six disciplines"
-        headingLead="Scroll — watch it"
-        headingItalic="open up"
-        note="Websites, software, mobile apps, AI automation, and commercial video — built under one written scope."
-        cards={crossAgencyCards}
-      />
+      {SERVICES.map((service) => (
+        <ReferenceServiceChapter key={service.slug} service={service} />
+      ))}
 
       {/* 3. Intentional Dark Studio Closing Anchor — Overhead Cobalt Spotlight + Pill CTA Geometry */}
       <section className="relative overflow-hidden border-t border-white/10 bg-[#111318] py-24 text-white lg:py-28">
