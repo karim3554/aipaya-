@@ -16,8 +16,8 @@ export function WebsiteBrowserComposition({
     <figure
       className={
         variant === "hero"
-          ? "relative aspect-[1448/1086] w-full overflow-hidden"
-          : "relative aspect-[4/3] w-full overflow-hidden"
+          ? "relative h-[52svh] min-h-[340px] max-h-[620px] w-full overflow-hidden sm:h-[58svh]"
+          : "relative aspect-[16/10] w-full overflow-hidden"
       }
     >
       <Image

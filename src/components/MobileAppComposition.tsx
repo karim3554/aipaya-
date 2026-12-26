@@ -18,8 +18,8 @@ export function MobileAppComposition({
     <figure
       className={
         variant === "hero"
-          ? "relative h-[88svh] min-h-[580px] w-full overflow-hidden bg-[#E8EFF7]"
-          : "relative aspect-[4/3] w-full overflow-hidden bg-[#E8EFF7]"
+          ? "relative h-[52svh] min-h-[340px] max-h-[620px] w-full overflow-hidden sm:h-[58svh] bg-[#E8EFF7]"
+          : "relative aspect-[16/10] w-full overflow-hidden bg-[#E8EFF7]"
       }
     >
       {/* Blurred extension of the same image fills the whole frame */}
