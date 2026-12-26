@@ -7,7 +7,7 @@ export const contentType = "image/png";
 export default function OpenGraphImage() {
   return renderAipayaOgImage({
     eyebrow: "Digital Development & AI Studio",
-    title: "Websites, Software, AI Automation & AI Video",
+    title: "Websites, Software, AI Automation ",
     subtitle:
       "Custom digital products, guarded AI workflows, and commercial creative production engineered for modern businesses.",
   });

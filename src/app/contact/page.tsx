@@ -11,7 +11,7 @@ import { WHATSAPP_URL } from "@/components/FounderNote";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact AIPaya to discuss website development, custom web or mobile applications, desktop software, AI business automation, or AI video production.",
+    "Contact AIPaya to discuss website development, custom web or mobile applications, desktop software, AI business automation.",
   alternates: { canonical: "/contact" },
 };
 

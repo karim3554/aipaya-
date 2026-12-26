@@ -31,7 +31,7 @@ export function SiteFooter() {
               </span>
             </Link>
             <p className="mt-5 max-w-sm text-[15.5px] leading-[1.68] text-white/74">
-              Digital development and creative technology agency building custom websites and web or mobile applications alongside desktop software with AI automation and commercial video production
+              Digital development and creative technology agency building custom websites and web or mobile applications alongside desktop software with AI automation production
             </p>
             {SITE_CONFIG.contactEmail && (
               <p className="mt-4 text-[14px] text-white/80">
@@ -174,7 +174,7 @@ export function SiteFooter() {
           <p>
             &copy; {year} AIPaya {SITE_CONFIG.domain} All rights reserved
           </p>
-          <p>Websites and applications with AI automation and AI video production</p>
+          <p>Websites and applications with AI automation</p>
         </div>
       </div>
 

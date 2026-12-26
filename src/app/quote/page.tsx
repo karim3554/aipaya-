@@ -9,7 +9,7 @@ import { WHATSAPP_URL } from "@/components/FounderNote";
 export const metadata: Metadata = {
   title: "Get a Project Quote",
   description:
-    "Request a structured project quote from AIPaya for website development, custom applications, AI business automation, or AI video production.",
+    "Request a structured project quote from AIPaya for website development, custom applications, AI business automation.",
   alternates: { canonical: "/quote" },
 };
 

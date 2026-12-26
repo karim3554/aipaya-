@@ -13,7 +13,7 @@ import { MagneticCtaButton } from "@/components/MagneticCtaButton";
 export const metadata: Metadata = {
   title: "About AIPaya",
   description:
-    "AIPaya is a digital development and creative technology agency focused on software engineering, practical AI automation, and AI video production for international businesses.",
+    "AIPaya is a digital development and creative technology agency focused on software engineering, practical AI automation for international businesses.",
   alternates: { canonical: "/about" },
 };
 
@@ -40,7 +40,7 @@ const PRINCIPLES = [
     number: "04",
     icon: Sparkles,
     title: "Disciplined visual craft",
-    text: "Whether designing a business website, a web application, or an AI commercial video, clear typography and visual hierarchy shape how buyers evaluate your brand.",
+    text: "Whether designing a business website, or a web application, clear typography and visual hierarchy shape how buyers evaluate your brand.",
   },
 ];
 
@@ -96,7 +96,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:col-span-5">
               <p className="animate-fade-up-delay-2 text-[17px] leading-[1.65] text-[#2D3446] sm:text-[18px]">
-                AIPaya serves businesses, founders, and organizations across the United States and international markets with custom software, AI automation, and commercial AI video production.
+                AIPaya serves businesses, founders, and organizations across the United States and international markets with custom software, AI automation.
               </p>
               <div className="animate-fade-up-delay-3 mt-7 flex flex-wrap gap-3.5">
                 <MagneticCtaButton
@@ -172,7 +172,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3. Operating Principles & Six Core Services */}
+      {/* 3. Operating Principles & Five Core Services */}
       <section className="relative overflow-hidden bg-[linear-gradient(180deg,#F4F1EA_0%,#FAF8F3_100%)] py-20 lg:py-28">
         <div className="mx-auto w-full max-w-[1380px] px-5 sm:px-8">
           <div className="max-w-3xl">
@@ -221,7 +221,7 @@ export default function AboutPage() {
                 className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#60A5FA]/50 to-transparent"
               />
               <h3 className="font-display text-[26px] font-bold tracking-[-0.025em] text-white sm:text-[30px]">
-                Six core services
+                Five core services
               </h3>
               <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {SERVICES.map((s) => {

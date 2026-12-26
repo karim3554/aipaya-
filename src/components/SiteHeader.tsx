@@ -151,7 +151,7 @@ export function SiteHeader() {
                 <div className="overflow-hidden rounded-[14px] border border-[#111318]/12 bg-[#FAF7F2] shadow-[0_28px_64px_-22px_rgba(17,19,24,0.24)]">
                   <div className="flex items-center justify-between border-b border-[#111318]/8 bg-[#F4F0E7] px-5 py-3">
                     <span className="text-[12.5px] font-semibold text-[#3E4350]">
-                      Six Core AIPaya Disciplines
+                      Five Core AIPaya Disciplines
                     </span>
                     <Link
                       href="/services"

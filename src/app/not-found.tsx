@@ -36,7 +36,7 @@ export default function NotFound() {
           </h1>
 
           <p className="mx-auto mt-4 max-w-[52ch] text-[16.5px] leading-[1.65] text-ink-muted sm:text-[18px]">
-            The page you requested may have moved, been renamed, or no longer exists. Use the links below to return to the homepage, explore our six core services, or start a project conversation.
+            The page you requested may have moved, been renamed, or no longer exists. Use the links below to return to the homepage, explore our five core services, or start a project conversation.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
@@ -70,7 +70,7 @@ export default function NotFound() {
                     All Services
                   </span>
                   <span className="block text-[13.5px] text-ink-muted">
-                    Explore websites, apps, AI &amp; video
+                    Explore websites, apps and AI
                   </span>
                 </div>
               </div>

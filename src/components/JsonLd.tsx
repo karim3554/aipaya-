@@ -46,7 +46,7 @@ export function organizationSchema() {
       "Mobile App Development",
       "AI & Business Automation",
       "AI Agent Development",
-      "AI Video & Creative Production",
+      "AI Business Automation",
     ],
   };
 }

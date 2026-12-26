@@ -201,7 +201,7 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
 
           {/* Full-Width 3D Scroll-Tilting Interactive Product Stage */}
           <div className="mt-10 sm:mt-12">
-            {service.slug === "website-development" || service.slug === "web-application-development" || service.slug === "desktop-application-development" || service.slug === "mobile-app-development" || service.slug === "ai-business-automation" || service.slug === "ai-video-creative-production" ? (
+            {service.slug === "website-development" || service.slug === "web-application-development" || service.slug === "desktop-application-development" || service.slug === "mobile-app-development" || service.slug === "ai-business-automation" ? (
               renderServicePreview(service.slug)
             ) : (
               <Tilt3DStage>{renderServicePreview(service.slug)}</Tilt3DStage>

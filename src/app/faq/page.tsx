@@ -9,7 +9,7 @@ import { breadcrumbSchema, JsonLd } from "@/components/JsonLd";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
-    "Direct answers about AIPaya's six digital development services, project timelines, source code ownership, AI business automation, AI video production, and scoping.",
+    "Direct answers about AIPaya's five digital development services, project timelines, source code ownership, AI business automation, and scoping.",
   alternates: { canonical: "/faq" },
 };
 

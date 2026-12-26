@@ -30,7 +30,7 @@ const INDUSTRIES: IndustrySector[] = [
   },
   {
     name: "E-Commerce & Retail",
-    focus: "Fast custom storefronts, inventory dashboards, and paid social video assets",
+    focus: "Fast custom storefronts, inventory dashboards, and paid social campaigns",
     icon: ShoppingBag,
   },
   {
@@ -55,7 +55,7 @@ const INDUSTRIES: IndustrySector[] = [
   },
   {
     name: "Education & Training",
-    focus: "Learning portals, enrollment web apps, and clear instructional video production",
+    focus: "Learning portals, enrollment web apps, and clear instructional content systems",
     icon: GraduationCap,
   },
 ];

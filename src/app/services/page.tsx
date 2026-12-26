@@ -11,9 +11,9 @@ import { MagneticCtaButton } from "@/components/MagneticCtaButton";
 import { SERVICE_SPLIT_TITLES } from "@/components/ServiceFanCards";
 
 export const metadata: Metadata = {
-  title: "Services — Web, Software, Mobile, AI Automation & AI Video",
+  title: "Services — Web, Software, Mobile, AI Automation ",
   description:
-    "Explore AIPaya's six core services: custom website development, web application development, desktop software, mobile app development, AI business automation, and AI video production.",
+    "Explore AIPaya's five core services: custom website development, web application development, desktop software, mobile app development, AI business automation.",
   alternates: { canonical: "/services" },
 };
 
@@ -42,7 +42,7 @@ export default function ServicesPage() {
             }}
             className="mt-4 font-monument text-[clamp(2.5rem,7.2vw,5.4rem)] font-black leading-[0.98] tracking-[-0.04em] text-[#0C1220]"
           >
-            <span className="hero-line-1 block">Six services,</span>
+            <span className="hero-line-1 block">Five services,</span>
             <em
               style={{
                 fontFamily: "inherit",
@@ -56,7 +56,7 @@ export default function ServicesPage() {
           <div className="mt-6 grid gap-7 lg:mt-8 lg:grid-cols-12 lg:items-end lg:gap-10">
             <div className="min-w-0 lg:col-span-7">
               <p className="hero-copy-enter max-w-[54ch] text-[17.5px] font-medium leading-[1.6] tracking-[-0.008em] text-[#2D3446] sm:text-[19.5px]">
-                AIPaya unites custom software engineering with applied AI automation and commercial film so you can engage one focused discipline or coordinate multiple systems under a single roadmap.
+                AIPaya unites custom software engineering with applied AI automation so you can engage one focused discipline or coordinate multiple systems under a single roadmap.
               </p>
             </div>
 
@@ -201,11 +201,11 @@ export default function ServicesPage() {
 
             <Reveal variant="up" delay={80}>
               <h2 className="mt-3 font-display text-[28px] font-bold leading-[1.07] tracking-[-0.032em] text-white sm:text-[40px] lg:text-[46px]">
-                Combine software engineering with AI automation and commercial video
+                Combine software engineering with AI automation
               </h2>
 
               <p className="mt-5 max-w-[58ch] text-[17px] leading-[1.65] text-white/78 sm:text-[19px]">
-                Many engagements unite multiple capabilities such as a custom web platform paired with guarded AI workflows and launch video assets under one coordinated scope
+                Many engagements unite multiple capabilities such as a custom web platform paired with guarded AI workflows under one coordinated scope
               </p>
 
               <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap">

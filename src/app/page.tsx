@@ -62,7 +62,7 @@ const STUDIO_COMMITMENTS: {
 export const metadata: Metadata = {
   title: "AIPaya | Digital Development & Creative Technology Agency",
   description:
-    "AIPaya is a digital development and creative technology agency providing custom website development, web applications, desktop software, mobile apps, AI business automation, and AI video production.",
+    "AIPaya is a digital development and creative technology agency providing custom website development, web applications, desktop software, mobile apps, AI business automation.",
   alternates: { canonical: "/" },
 };
 
@@ -92,12 +92,6 @@ const CAPABILITIES: CapabilityItem[] = [
       "Custom AI agents, support triage assistants, document extraction pipelines, and automated CRM workflows under human oversight.",
   },
   {
-    iconKey: "video",
-    title: "AI Video and Creative Direction",
-    description:
-      "Commercial brand films, product launch spots, and paid social ad variations mastered in 16:9, 9:16, and 1:1 formats.",
-  },
-  {
     iconKey: "shield",
     title: "Security and Code Ownership",
     description:
@@ -116,13 +110,13 @@ const DELIVERY_PROCESS = [
     step: "02",
     title: "Architecture and Direction",
     description:
-      "Establish information architecture, responsive layout systems, PostgreSQL schemas, AI guardrails, and video storyboards.",
+      "Establish information architecture, responsive layout systems, PostgreSQL schemas, and AI guardrails.",
   },
   {
     step: "03",
     title: "Build and Production",
     description:
-      "Develop typed, maintainable software while connecting external APIs and producing color-graded commercial video assets in clear milestones.",
+      "Develop typed, maintainable software while and connecting external APIs in clear milestones.",
   },
   {
     step: "04",
@@ -154,7 +148,7 @@ export default function HomePage() {
       {/* 1. Cinematic Multi-Discipline Agency Showreel Hero */}
       <HeroReel />
 
-      {/* 1.5. Magic UI Studio Marquee — Six Services & Core Technologies */}
+      {/* 1.5. Magic UI Studio Marquee — Five Services & Core Technologies */}
       <StudioMarquee />
 
       {/* 1.75. Honest Studio Trust Strip */}
@@ -198,10 +192,10 @@ export default function HomePage() {
             </p>
             <h2 className="font-display text-[35px] font-bold leading-[1.04] tracking-[-0.036em] text-ink sm:text-[48px] lg:text-[52px] xl:text-[58px]">
               One creative technology agency for{" "}
-              <span className="text-[#2447F9]">software, AI,</span>{" "}
+              <span className="text-[#2447F9]">software and AI,</span>{" "}
               and{" "}
               <span className="relative inline-block max-w-full pb-1.5">
-                commercial visuals
+                automation systems
                 <svg
                   viewBox="0 0 260 14"
                   fill="none"
@@ -265,7 +259,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Six Core Services — Interactive Visual Showcase Stage */}
+      {/* 3. Five Core Services — Interactive Visual Showcase Stage */}
       <HomeServicesStage />
 
       {/* 4. Agency Approach & Technical Capabilities */}

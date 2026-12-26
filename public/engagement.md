@@ -39,11 +39,6 @@ Every project is scoped individually in writing before work begins. Published st
 - Starting price: $1,490. Estimated timeline: 2 to 4 weeks.
 - Safety standard: Deterministic backend orchestration, strict input/output validation, verified knowledge grounding, and explicit allow-listed tools.
 
-### 6. AI Video & Creative Production
-- URL: https://www.aipaya.com/services/ai-video-creative-production
-- Scope: Commercial brand films, product launch videos, paid social ad variations, and website hero reels.
-- Starting price: $690. Estimated timeline: 1 to 2 weeks.
-- Mastered formats: 16:9 widescreen, 9:16 vertical (Reels/TikTok/Shorts), 1:1 and 4:5 social feeds.
 
 ## Budget Ranges Accepted in Scoping
 Prospective clients can indicate an approximate budget range on https://www.aipaya.com/quote:
@@ -56,7 +51,7 @@ Prospective clients can indicate an approximate budget range on https://www.aipa
 
 ## Delivery Model & Ownership
 1. Discovery and scoping: Written scope, architecture plan, and milestone schedule.
-2. Architecture and direction: Responsive layouts, data models, AI guardrails, or storyboards.
+2. Architecture and direction: Responsive layouts, data models, or AI guardrails.
 3. Engineering and production: Iterative builds in typed, maintainable code.
 4. QA, launch, and handover: Cross-device verification, security checks, and deployment.
 

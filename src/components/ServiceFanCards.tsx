@@ -54,22 +54,6 @@ export const SERVICE_SPLIT_TITLES: Record<
     statementItalic: "right in their hands.",
     statementSub: "Unified iOS and Android apps engineered with tactile speed, offline resilience, and clean store submission readiness.",
   },
-  "ai-business-automation": {
-    bold: "AI & business",
-    italic: "automation",
-    accent: "#0F8C79",
-    statementLead: "Repetitive triage and manual CRM entry drain senior hours. Guarded AI workflows handle routine steps with",
-    statementItalic: "human approval where it counts.",
-    statementSub: "Grounded support assistants, webhook-to-CRM pipelines, and structured operational digests with full audit logs.",
-  },
-  "ai-video-creative-production": {
-    bold: "AI video &",
-    italic: "creative",
-    accent: "#C93B2B",
-    statementLead: "Campaigns stall when traditional shoots take months. Art-directed commercial visuals ship in days across",
-    statementItalic: "every screen format.",
-    statementSub: "Product launch films, color-graded commercial spots, and 16:9, 9:16, and 1:1 paid social cutdowns built under one direction.",
-  },
 };
 
 export function getServiceFanCards(slug: string): [FanCardData, FanCardData, FanCardData] {

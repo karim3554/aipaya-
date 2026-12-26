@@ -111,22 +111,6 @@ const PANELS: ServicePanelSpec[] = [
     connectorPath: "M 340 318 Q 272 372 224 416",
     connectorId: "eco-conn-mobile",
   },
-  {
-    slug: "ai-video-creative-production",
-    label: "AI Video Production",
-    caption: "Create without limits",
-    borderColor: "rgba(244, 63, 94, 0.24)",
-    hoverBorderColor: "#E11D48",
-    glowColor: "rgba(244, 63, 94, 0.18)",
-    orbitColor: "#E11D48",
-    badgeBg: "linear-gradient(135deg, #FB7185 0%, #E11D48 100%)",
-    desktopPos: "right-[5%] bottom-[3%]",
-    desktopTransform: "perspective(1100px) rotateY(-15deg) rotateX(-5deg) rotateZ(-1deg)",
-    floatClass: "orbit-float-c",
-    enterClass: "hero-panel-enter-5",
-    connectorPath: "M 432 318 Q 520 374 584 418",
-    connectorId: "eco-conn-video",
-  },
 ];
 
 /* --------------------------------------------------------------------------
@@ -1067,7 +1051,7 @@ export function HeroEcosystem() {
           <CentralBrandCube />
         </div>
 
-        {/* Six Distinct Floating Interactive 3D Service Panels */}
+        {/* Five Distinct Floating Interactive 3D Service Panels */}
         {PANELS.map((spec) => (
           <div
             key={spec.slug}

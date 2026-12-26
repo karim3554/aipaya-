@@ -9,13 +9,13 @@ export const GLOBAL_FAQS: GlobalFaqItem[] = [
     category: "Agency and Services",
     question: "What services does AIPaya provide?",
     answer:
-      "AIPaya provides six core digital development and AI creative services covering Website Development, and redesign alongside Web Application Development, and Windows or macOS Desktop Software plus iOS, and Android Mobile Apps as well as AI Business Automation, and AI Video Production.",
+      "AIPaya provides five core digital development and AI services covering Website Development, and redesign alongside Web Application Development, and Windows or macOS Desktop Software plus iOS, and Android Mobile Apps and AI Business Automation.",
   },
   {
     category: "Agency and Services",
     question: "Who does AIPaya work with?",
     answer:
-      "AIPaya serves businesses, founders, startups, and growing organizations across the United States and international markets looking for dependable software engineering or modern web design and practical AI automation or commercial AI video production.",
+      "AIPaya serves businesses, founders, startups, and growing organizations across the United States and international markets looking for dependable software engineering or modern web design and practical AI automation.",
   },
   {
     category: "Process and Delivery",
@@ -46,12 +46,6 @@ export const GLOBAL_FAQS: GlobalFaqItem[] = [
     question: "What makes AIPaya AI automation solutions reliable for business operations?",
     answer:
       "We engineer AI systems with deterministic backend orchestration and strict input or output validation paired with verified company knowledge grounding and human approval checkpoints rather than deploying unguarded prompts.",
-  },
-  {
-    category: "AI Video and Creative",
-    question: "How are AI-generated commercial videos used by businesses?",
-    answer:
-      "Businesses use AIPaya AI video and creative production for product launch spots and paid social advertising variations alongside brand films and cinematic website hero visuals to achieve art-directed quality faster than traditional studio shoots.",
   },
   {
     category: "Pricing and Quotes",

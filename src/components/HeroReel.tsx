@@ -44,7 +44,7 @@ export function HeroReel() {
               </span>
               <span className="hero-line-2 mt-1.5 block">
                 <span className="relative inline-block pb-2">
-                  AI systems and film
+                  AI automation systems
                   <svg
                     viewBox="0 0 310 18"
                     fill="none"

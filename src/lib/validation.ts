@@ -6,7 +6,7 @@ export const SERVICE_OPTIONS = [
   "Desktop Application Development",
   "Mobile App Development",
   "AI & Business Automation",
-  "AI Video & Creative Production",
+  "AI Business Automation",
   "Multiple Services",
 ] as const;
 

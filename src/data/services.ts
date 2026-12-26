@@ -132,7 +132,7 @@ export const SERVICES: ServiceDefinition[] = [
         description: "Test across screen sizes and verify forms and metadata before deploying cleanly with documentation",
       },
     ],
-    relatedSlugs: ["web-application-development", "ai-business-automation", "ai-video-creative-production"],
+    relatedSlugs: ["web-application-development", "ai-business-automation"],
     faqs: [
       {
         question: "Do you handle both brand-new websites and full redesigns of existing sites?",
@@ -684,7 +684,7 @@ export const SERVICES: ServiceDefinition[] = [
         description: "Test against edge cases and deploy with clear logging and cost limits for ongoing refinement",
       },
     ],
-    relatedSlugs: ["web-application-development", "website-development", "ai-video-creative-production"],
+    relatedSlugs: ["web-application-development", "website-development"],
     faqs: [
       {
         question: "How do you prevent AI assistants from giving inaccurate or unsupported answers?",
@@ -725,144 +725,6 @@ export const SERVICES: ServiceDefinition[] = [
         question: "What handover and ongoing refinement options exist after launch?",
         answer:
           "Every deployment includes operational runbooks and monitoring documentation so your team can oversee daily runs alongside optional ongoing tuning as your workflows and models evolve",
-      },
-    ],
-  },
-  {
-    slug: "ai-video-creative-production",
-    number: "06",
-    shortTitle: "AI Video and Creative",
-    quoteOption: "AI Video & Creative Production",
-    title: "AI Video and Commercial Creative Production",
-    searchTitle: "AI Video Production & Commercial Advertising Video Services",
-    headline: "Art-directed AI commercial videos and product promos with social ad assets",
-    summary:
-      "AI-assisted advertising videos and product promotional films alongside social media video campaigns and cohesive brand storytelling mastered for every channel",
-    startingPrice: "Starting from $690",
-    timelineRange: "Estimated 1 to 2 weeks",
-    pricingNote: "Final investment depends on the written project scope",
-    metaDescription:
-      "AI video production and commercial creative services by AIPaya. Create product promotional videos, paid social ad variations, and brand films in 16:9, 9:16, and 1:1 formats.",
-    heroVideo: "/videos/service-ai-video-v2.mp4",
-    heroPoster: "/images/poster-ai-video-v2.jpg",
-    featureImage: "/images/poster-ai-video-v2.jpg",
-    featureImageAlt: "Commercial AI video production suite with 16:9, 9:16, and 1:1 multi-format mastering timeline",
-    whoNeedsIt: [
-      {
-        title: "E-commerce and product brands",
-        description: "Brands needing polished product launch spots and multiple opening-hook variations for paid social testing",
-      },
-      {
-        title: "Digital and SaaS companies",
-        description: "Technology businesses wanting crisp visual storytelling and ambient hero reels without organizing traditional shoots",
-      },
-      {
-        title: "Marketing and growth teams",
-        description: "Teams needing consistent creative assets mastered simultaneously for websites and YouTube alongside Reels and TikTok",
-      },
-    ],
-    solutionsBuilt: [
-      "AI-generated commercial and brand promotional videos",
-      "Product launch and feature showcase films",
-      "Vertical social ad campaigns for Reels and TikTok and Shorts",
-      "Website hero background loops and motion sequences",
-      "Modular ad hook variations for structured campaign testing",
-    ],
-    technologies: ["Creative Direction and Storyboarding", "AI Video Generation", "Motion Graphics", "Color Grading", "Sound Design and Captions", "16:9 and 9:16 and 1:1 Mastering"],
-    problemsSolved: [
-      "Traditional commercial shoots requiring high studio budgets and months of scheduling",
-      "Generic low-effort video templates that fail to hold attention or reflect brand quality",
-      "Inconsistent visual tone across product launches and paid ads and website hero video",
-      "Slow turnaround when marketers need fresh ad angles and aspect ratios quickly",
-    ],
-    deliverables: [
-      "AI-generated commercial and brand promotional videos",
-      "Product launch and feature showcase films",
-      "Multi-format social media video campaigns in 16:9 and 9:16 and 1:1",
-      "Website hero reels and ambient motion backgrounds",
-      "Creative direction and storyboarding with pacing and sound design",
-      "Ad variations for structured performance testing",
-    ],
-    useCases: [
-      {
-        title: "Product Promotional and Paid Ad Campaigns",
-        description:
-          "Commercial spots and hook variations tailored for paid social and YouTube alongside product landing pages",
-      },
-      {
-        title: "Brand Launch and Website Cinema",
-        description:
-          "Art-directed visual stories and looping hero reels that give digital brands immediate visual presence",
-      },
-      {
-        title: "Rapid Creative Concepting",
-        description:
-          "Bringing ambitious visual concepts to life quickly without multi-day location logistics",
-      },
-    ],
-    process: [
-      {
-        step: "01",
-        title: "Creative Brief and Concept",
-        description: "Define campaign goal and target audience along with visual tone and target channel formats",
-      },
-      {
-        step: "02",
-        title: "Storyboarding and Visual Direction",
-        description: "Establish shot sequence and lighting mood with typography treatment and brand color continuity",
-      },
-      {
-        step: "03",
-        title: "Generation Editing and Sound",
-        description: "Produce curated visual sequences and refine pacing with color grading and crisp audio",
-      },
-      {
-        step: "04",
-        title: "Multi-Format Mastering",
-        description: "Export web-optimized and platform-ready masters across desktop and mobile and social channels",
-      },
-    ],
-    relatedSlugs: ["website-development", "ai-business-automation", "mobile-app-development"],
-    faqs: [
-      {
-        question: "What video formats and aspect ratios do you deliver?",
-        answer:
-          "We deliver mastered files tailored to each channel including 16:9 widescreen for websites and YouTube alongside 9:16 vertical for Reels and TikTok and Shorts plus 1:1 or 4:5 for social feeds",
-      },
-      {
-        question: "How do you keep AI-generated video aligned with our brand identity?",
-        answer:
-          "Every project starts with art direction that locks color palette and lighting mood alongside typography and pacing so the final film feels deliberate and consistent with your brand",
-      },
-      {
-        question: "Can you produce multiple ad variations from one concept?",
-        answer:
-          "Yes videos are structured around modular opening hooks and calls to action across multiple lengths so marketing teams can test what performs best",
-      },
-      {
-        question: "Are the delivered videos optimized for fast website loading?",
-        answer:
-          "Yes web hero loops are compressed and accompanied by matching poster frames so they play smoothly without hurting page load speed",
-      },
-      {
-        question: "How are AI video production scope and investment determined?",
-        answer:
-          "Production is scoped individually from your creative brief based on total deliverables and runtime alongside the number of hook variations and target aspect ratios so pricing is clear before production starts",
-      },
-      {
-        question: "What determines the turnaround timeline for a video campaign?",
-        answer:
-          "Turnaround depends on storyboard complexity and the number of format masters or ad variations alongside feedback rounds with clear review milestones established during pre-production",
-      },
-      {
-        question: "Do we own full commercial usage rights to the final video assets?",
-        answer:
-          "Yes upon completion you receive full ownership and commercial rights to all final mastered video files and poster frames across your websites and paid ad channels",
-      },
-      {
-        question: "Can we request future cutdowns or new campaign variations after delivery?",
-        answer:
-          "Yes we organize final masters and visual direction references cleanly at handover so follow-up seasonal edits or fresh ad hook variations can be produced efficiently whenever your campaigns expand",
       },
     ],
   },

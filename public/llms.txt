@@ -8,7 +8,6 @@
 - [Desktop Application Development](https://www.aipaya.com/services/desktop-application-development): Windows and macOS desktop applications, business management software, internal tools, and offline-capable custom software. Starting from $3,900, estimated 6 to 10 weeks.
 - [Mobile App Development](https://www.aipaya.com/services/mobile-app-development): iOS, Android, and cross-platform mobile applications for customer-facing products and internal business operations. Starting from $5,900, estimated 6 to 12 weeks.
 - [AI & Business Automation](https://www.aipaya.com/services/ai-business-automation): Custom AI agents, business process automation, grounded customer support assistants, document extraction, workflow orchestration, and API integrations. Starting from $1,490, estimated 2 to 4 weeks.
-- [AI Video & Creative Production](https://www.aipaya.com/services/ai-video-creative-production): AI-generated advertising videos, product promotional films, commercial video production, social media video campaigns (16:9, 9:16, 1:1), and brand visuals. Starting from $690, estimated 1 to 2 weeks.
 
 ## Engagement & Scoping Guide
 - [Engagement & Scope Overview (Markdown)](https://www.aipaya.com/engagement.md): Machine-readable summary of AIPaya's engagement model, deliverables, technology foundations, budget ranges, and source code ownership terms.

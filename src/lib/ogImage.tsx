@@ -257,7 +257,7 @@ export function renderAipayaOgImage({
               color: "#525A6B",
             }}
           >
-            Web · Software · Mobile · AI Automation · AI Video
+            Web · Software · Mobile · AI Automation 
           </span>
         </div>
       </div>

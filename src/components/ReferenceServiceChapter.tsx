@@ -11,7 +11,6 @@ import { WebAppDashboardComposition } from "./WebAppDashboardComposition";
 import { DesktopAppComposition } from "./DesktopAppComposition";
 import { MobileAppComposition } from "./MobileAppComposition";
 import { AiAutomationComposition } from "./AiAutomationComposition";
-import { AiVideoComposition } from "./AiVideoComposition";
 
 /* Suitable realistic imagery per service — architecture, interfaces, devices,
    operations and studio equipment only. No people, no women, no copied
@@ -61,28 +60,6 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
     caption: "In their pocket, on their mind.",
     sub: "Booking and ordering in a few taps.",
   },
-  "ai-business-automation": {
-    hero: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=90&w=2560&auto=format&fit=crop",
-    alt: "AI robotic hand reaching toward light",
-    forms: [
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=90&w=1800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=90&w=1800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1555255707-c07966088b7b?q=90&w=1800&auto=format&fit=crop",
-    ],
-    caption: "The busywork, handled.",
-    sub: "Routine handoffs run themselves. Your team approves what matters.",
-  },
-  "ai-video-creative-production": {
-    hero: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=90&w=2560&auto=format&fit=crop",
-    alt: "Professional video camera in a bright studio",
-    forms: [
-      "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=90&w=1800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=90&w=1800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=90&w=1800&auto=format&fit=crop",
-    ],
-    caption: "A studio, without the shoot.",
-    sub: "Art-directed commercial film and campaign assets, mastered for every channel.",
-  },
 };
 
 const SURFACES: Record<string, string> = {
@@ -91,7 +68,6 @@ const SURFACES: Record<string, string> = {
   "desktop-application-development": "bg-[linear-gradient(155deg,#F1FBF6_0%,#E2F6EC_100%)]",
   "mobile-app-development": "bg-[linear-gradient(155deg,#F8F4FF_0%,#EFE8FF_100%)]",
   "ai-business-automation": "bg-[linear-gradient(155deg,#FEFCF2_0%,#FAF2DC_100%)]",
-  "ai-video-creative-production": "bg-[linear-gradient(155deg,#FFF5F5_0%,#FDEAEC_100%)]",
 };
 
 export function ReferenceServiceChapter({ service, compact = false }: { service: ServiceDefinition; compact?: boolean }) {
@@ -145,10 +121,6 @@ export function ReferenceServiceChapter({ service, compact = false }: { service:
           <div className="full-bleed-visual">
             <AiAutomationComposition variant="hero" />
           </div>
-        ) : service.slug === "ai-video-creative-production" ? (
-          <div className="full-bleed-visual">
-            <AiVideoComposition variant="hero" />
-          </div>
         ) : (
         <Tilt3DStage className="full-bleed-visual">
           <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
@@ -192,8 +164,6 @@ export function ReferenceServiceChapter({ service, compact = false }: { service:
                     <MobileAppComposition variant="form" />
                   ) : service.slug === "ai-business-automation" ? (
                     <AiAutomationComposition variant="form" />
-                  ) : service.slug === "ai-video-creative-production" ? (
-                    <AiVideoComposition variant="form" />
                   ) : (
                     /* eslint-disable-next-line @next/next/no-img-element */
                     <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />

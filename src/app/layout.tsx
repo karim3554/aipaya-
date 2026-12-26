@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AIPaya | Digital Development & Creative Technology Agency",
     description:
-      "Websites and applications. AI automation and commercial video.",
+      "Websites and applications. AI automation.",
     images: [SITE_CONFIG.defaultOgImage],
   },
 };

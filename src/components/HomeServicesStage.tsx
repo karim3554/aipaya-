@@ -24,7 +24,7 @@ export function HomeServicesStage() {
 
             <h2>
               <MonumentTitle
-                text="Six focused disciplines"
+                text="Five focused disciplines"
                 trigger="scroll"
                 className="mt-3 text-[clamp(2rem,4.4vw,3.75rem)] leading-[1.06] tracking-[-0.036em] text-[#0C1220]"
               />
@@ -42,14 +42,14 @@ export function HomeServicesStage() {
               href="/services"
               className="btn-studio inline-flex min-h-[50px] shrink-0 items-center gap-2 rounded-[6px] border border-[#111318]/20 bg-white px-6 text-[14.5px] font-semibold text-[#111318] shadow-2xs transition-colors hover:border-[#111318]/45 motion-reduce:transition-none"
             >
-              <span>View All Six Services</span>
+              <span>View All Five Services</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </Reveal>
         </div>
       </div>
 
-      {/* Six Full-Width Unified Editorial Chapters */}
+      {/* Five Full-Width Unified Editorial Chapters */}
       <div>
         {SERVICES.map((service) => (
           <ReferenceServiceChapter key={service.slug} service={service} compact />
