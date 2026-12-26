@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { SERVICES } from "@/data/services";
@@ -21,7 +23,7 @@ export function SiteFooter() {
         <div className="grid gap-12 pb-14 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column: Larger, Clearer AIPaya Mark */}
           <div className="lg:col-span-4">
-            <Link href="/" className="group inline-flex items-center gap-3.5 text-white">
+            <Link href="/" aria-label="AIPaya home" onClick={() => { if (window.location.pathname === "/") window.scrollTo({ top: 0, behavior: "smooth" }); }} className="group inline-flex cursor-pointer items-center gap-3.5 text-white">
               <BrandMark
                 variant="light"
                 className="h-11 w-11 transition-transform duration-300 group-hover:scale-105"

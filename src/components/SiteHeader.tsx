@@ -75,8 +75,13 @@ export function SiteHeader() {
           {/* Clean Reference Brand Lockup */}
           <Link
             href="/"
-            className="group inline-flex items-center gap-2.5 text-[#111318]"
-            onClick={() => setMenuOpen(false)}
+            aria-label="AIPaya home"
+            className="group relative z-10 inline-flex shrink-0 cursor-pointer items-center gap-2.5 text-[#111318]"
+            onClick={() => {
+              setMenuOpen(false);
+              setServicesOpen(false);
+              if (pathname === "/") window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
           >
             <BrandMark
               variant="dark"
@@ -281,10 +286,18 @@ export function SiteHeader() {
         inert={!menuOpen || undefined}
       >
         <div className="flex items-center justify-between border-b border-[#111318]/10 pb-4">
-          <span className="inline-flex items-center gap-2 font-display text-lg font-bold tracking-tight">
+          <Link
+            href="/"
+            aria-label="AIPaya home"
+            onClick={() => {
+              setMenuOpen(false);
+              if (pathname === "/") window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+            className="inline-flex cursor-pointer items-center gap-2 font-display text-lg font-bold tracking-tight"
+          >
             <BrandMark variant="dark" idSuffix="mobile-drawer" className="h-8 w-8" />
             AIPaya
-          </span>
+          </Link>
           <button
             type="button"
             onClick={() => setMenuOpen(false)}
