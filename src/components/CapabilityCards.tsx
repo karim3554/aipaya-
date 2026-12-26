@@ -24,9 +24,11 @@ export interface CapabilityItem {
 function CapabilityCard({
   cap,
   delay,
+  className = "",
 }: {
   cap: CapabilityItem;
   delay: number;
+  className?: string;
 }) {
   const Icon = ICON_MAP[cap.iconKey];
   const [halo, setHalo] = useState({ x: 50, y: 20, active: false });
@@ -55,7 +57,7 @@ function CapabilityCard({
   };
 
   return (
-    <Reveal variant="up" delay={delay} className="h-full">
+    <Reveal variant="up" delay={delay} className={`h-full ${className}`}>
       <article
         onPointerMove={handlePointerMove}
         onPointerLeave={handlePointerLeave}
@@ -95,9 +97,9 @@ function CapabilityCard({
 
 export function CapabilityCards({ items }: { items: CapabilityItem[] }) {
   return (
-    <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+    <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-6 lg:gap-7">
       {items.map((cap, idx) => (
-        <CapabilityCard key={cap.title} cap={cap} delay={(idx % 3) * 85} />
+        <CapabilityCard key={cap.title} cap={cap} delay={(idx % 3) * 85} className={idx < 3 ? "lg:col-span-2" : "lg:col-span-3"} />
       ))}
     </div>
   );

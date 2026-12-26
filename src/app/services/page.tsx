@@ -73,10 +73,10 @@ export default function ServicesPage() {
                   />
                 </MagneticCtaButton>
                 <Link
-                  href="/contact"
+                  href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                   className="inline-flex min-h-[54px] items-center justify-center rounded-full border border-[#111318]/30 bg-white px-7 text-[15.5px] font-semibold tracking-[-0.01em] text-[#111318] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2447F9] hover:text-[#2447F9] motion-reduce:transform-none motion-reduce:transition-none"
                 >
-                  <span>Get a Quick Estimate</span>
+                  <span>Chat on WhatsApp</span>
                 </Link>
               </div>
               <p className="hero-cta-enter mt-4 text-[13px] font-medium text-[#363D4E]/85 lg:text-right">
@@ -220,10 +220,10 @@ export default function ServicesPage() {
                   />
                 </MagneticCtaButton>
                 <Link
-                  href="/contact"
+                  href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                   className="inline-flex min-h-[56px] items-center justify-center rounded-full border border-white/26 bg-white/[0.04] px-8 text-[15.5px] font-semibold tracking-[-0.01em] text-white transition-all duration-200 hover:-translate-y-0.5 hover:border-[#CED8FF] hover:bg-white/[0.1] motion-reduce:transform-none motion-reduce:transition-none"
                 >
-                  <span>Get a Quick Estimate</span>
+                  <span>Chat on WhatsApp</span>
                 </Link>
               </div>
               <p className="mt-4 text-[13px] font-medium text-white/65">

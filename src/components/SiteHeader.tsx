@@ -164,14 +164,14 @@ export function SiteHeader() {
                   </div>
 
                   <div className="grid grid-cols-2 divide-x divide-y divide-[#111318]/8">
-                    {SERVICES.map((service) => {
+                    {SERVICES.map((service, i) => {
                       const theme = getServiceTheme(service.slug);
                       return (
                         <Link
                           key={service.slug}
                           href={`/services/${service.slug}`}
                           onClick={() => setServicesOpen(false)}
-                          className="group/item flex items-start gap-3.5 p-4 transition-colors hover:bg-[#F2ECE0] motion-reduce:transition-none"
+                          className={`group/item flex items-start gap-3.5 p-4 ${i === SERVICES.length - 1 ? "col-span-2" : ""} transition-colors hover:bg-[#F2ECE0] motion-reduce:transition-none`}
                         >
                           <span
                             style={{ backgroundColor: theme.surfaceBlock }}

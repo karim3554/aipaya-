@@ -186,10 +186,10 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
                   />
                 </Link>
                 <Link
-                  href="/contact"
+                  href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                   className="inline-flex min-h-[54px] items-center justify-center rounded-full border border-[#111318]/30 bg-white px-6 text-[15px] font-semibold tracking-[-0.01em] text-[#111318] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2447F9] hover:text-[#2447F9] motion-reduce:transform-none motion-reduce:transition-none sm:px-7"
                 >
-                  <span>Get a Quick Estimate</span>
+                  <span>Chat on WhatsApp</span>
                 </Link>
               </div>
 
@@ -659,8 +659,6 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
         description="Share your objectives and target timeline along with your existing systems to receive a structured scope recommendation"
         primaryLabel="Start a Project"
         primaryHref={`/quote?service=${encodeURIComponent(service.quoteOption)}`}
-        secondaryLabel="Get a Quick Estimate"
-        secondaryHref="/contact"
       />
     </>
   );

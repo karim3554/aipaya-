@@ -104,11 +104,11 @@ const PANELS: ServicePanelSpec[] = [
     glowColor: "rgba(139, 92, 246, 0.18)",
     orbitColor: "#7C3AED",
     badgeBg: "linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%)",
-    desktopPos: "left-[10%] bottom-[3%]",
-    desktopTransform: "perspective(1100px) rotateY(14deg) rotateX(-5deg) rotateZ(1deg)",
+    desktopPos: "left-[calc(50%-98px)] bottom-[2%] xl:left-[calc(50%-107px)]",
+    desktopTransform: "perspective(1100px) rotateY(0deg) rotateX(-5deg) rotateZ(0deg)",
     floatClass: "orbit-float-b",
     enterClass: "hero-panel-enter-4",
-    connectorPath: "M 340 318 Q 272 372 224 416",
+    connectorPath: "M 385 330 Q 385 378 385 424",
     connectorId: "eco-conn-mobile",
   },
 ];
@@ -1101,8 +1101,8 @@ export function HeroEcosystem() {
         </div>
 
         <div className="mt-4 grid w-full grid-cols-2 gap-2.5">
-          {PANELS.map((spec) => (
-            <div key={spec.slug} className={spec.enterClass}>
+          {PANELS.map((spec, i) => (
+            <div key={spec.slug} className={`${spec.enterClass} ${i === PANELS.length - 1 ? "col-span-2 mx-auto w-[calc(50%-5px)]" : ""}`}>
               <FloatingServicePanel
                 spec={spec}
                 mobile

@@ -226,10 +226,10 @@ export default function HomePage() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
               </Link>
               <Link
-                href="/contact"
+                href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                 className="btn-studio inline-flex min-h-[48px] items-center rounded-[4px] border border-[#111318]/30 bg-white px-6 text-[14.5px] font-semibold text-ink hover:border-accent hover:text-accent"
               >
-                Get a Quick Estimate
+                Chat on WhatsApp
               </Link>
             </div>
           </Reveal>
@@ -389,7 +389,6 @@ export default function HomePage() {
         heading="Ready to build your next website or intelligent software system"
         description="Share your goals, required service, and target timeline to receive a structured scope recommendation and practical next steps."
         primaryLabel="Start a Project"
-        secondaryLabel="Get a Quick Estimate"
       />
     </>
   );

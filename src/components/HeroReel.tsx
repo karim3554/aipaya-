@@ -21,7 +21,7 @@ export function HeroReel() {
             <h1 className="mt-3 font-display text-[33.5px] font-bold leading-[1.15] tracking-[-0.038em] text-[#0C1220] min-[412px]:text-[36.5px] sm:text-[50px] sm:leading-[1.13] lg:text-[49px] xl:text-[57px] xl:leading-[1.11] xl:tracking-[-0.04em]">
               <span className="hero-line-1 block">
                 <span className="relative inline-block pb-2">
-                  Websites and software
+                  Websites and systems
                   <svg
                     viewBox="0 0 340 18"
                     fill="none"
@@ -44,7 +44,7 @@ export function HeroReel() {
               </span>
               <span className="hero-line-2 mt-1.5 block">
                 <span className="relative inline-block pb-2">
-                  AI automation systems
+                  that bring you clients
                   <svg
                     viewBox="0 0 310 18"
                     fill="none"
@@ -67,7 +67,7 @@ export function HeroReel() {
               </span>
               <span className="hero-line-3 mt-1.5 block text-[#2447F9]">
                 <span className="relative inline-block pb-2">
-                  built as one studio
+                  and save your time
                   <svg
                     viewBox="0 0 320 18"
                     fill="none"
@@ -91,7 +91,7 @@ export function HeroReel() {
             </h1>
 
             <p className="hero-copy-enter mt-5 max-w-[42ch] text-[16.5px] font-medium leading-[1.62] tracking-[-0.008em] text-[#2D3446] sm:mt-6 sm:text-[18px] xl:text-[18.5px]">
-              Digital products for founders and growing teams. Built to win clients and save hours.
+              Website design and development with practical AI automation for founders, small businesses, and growing teams.
             </p>
 
             {/* Primary & Secondary Hero CTAs + Reassurance Micro-line */}
@@ -108,10 +108,10 @@ export function HeroReel() {
                   />
                 </MagneticCtaButton>
                 <Link
-                  href="/contact"
+                  href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                   className="inline-flex min-h-[58px] items-center justify-center rounded-full border border-[#111318]/30 bg-white px-7 text-[15.5px] font-semibold tracking-[-0.01em] text-[#111318] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2447F9] hover:bg-white hover:text-[#2447F9] motion-reduce:transform-none"
                 >
-                  Get a Quick Estimate
+                  Chat on WhatsApp
                 </Link>
               </div>
               <p className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] font-medium text-[#363D4E]/85">

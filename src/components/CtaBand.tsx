@@ -12,16 +12,12 @@ export function CtaBand({
   description = "Share your scope and target timeline along with your technical context so we can reply with clear architecture direction and practical next steps",
   primaryLabel = "Start a Project",
   primaryHref = "/quote",
-  secondaryLabel = "Get a Quick Estimate",
-  secondaryHref = "/contact",
 }: {
   eyebrow?: string;
   heading?: string;
   description?: string;
   primaryLabel?: string;
   primaryHref?: string;
-  secondaryLabel?: string;
-  secondaryHref?: string;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const [pointerShift, setPointerShift] = useState(0);
@@ -148,12 +144,6 @@ export function CtaBand({
                 aria-hidden="true"
               />
             </MagneticCtaButton>
-            <Link
-              href={secondaryHref}
-              className="btn-studio inline-flex min-h-[54px] items-center justify-center rounded-[4px] border border-white/28 px-7 text-[15px] font-semibold text-white hover:border-accent-soft hover:bg-white/6"
-            >
-              {secondaryLabel}
-            </Link>
             <a
               href="https://wa.me/213793115371"
               target="_blank"

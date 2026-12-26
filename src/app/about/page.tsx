@@ -107,10 +107,10 @@ export default function AboutPage() {
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </MagneticCtaButton>
                 <Link
-                  href="/contact"
+                  href="https://wa.me/213793115371" target="_blank" rel="noopener noreferrer"
                   className="inline-flex min-h-[54px] items-center rounded-full border border-[#111318]/30 bg-white px-7 text-[15px] font-semibold text-[#111318] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#2447F9] hover:text-[#2447F9]"
                 >
-                  Get a Quick Estimate
+                  Chat on WhatsApp
                 </Link>
               </div>
             </div>
@@ -223,14 +223,14 @@ export default function AboutPage() {
               <h3 className="font-display text-[26px] font-bold tracking-[-0.025em] text-white sm:text-[30px]">
                 Five core services
               </h3>
-              <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {SERVICES.map((s) => {
+              <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+                {SERVICES.map((s, i) => {
                   const theme = getServiceTheme(s.slug);
                   return (
                     <Link
                       key={s.slug}
                       href={`/services/${s.slug}`}
-                      className="group flex items-center justify-between rounded-[10px] border border-white/10 bg-[#161A24]/90 px-4.5 py-4 text-[15px] font-semibold text-white transition-all duration-250 lg:hover:-translate-y-0.5 lg:hover:border-[#3B5BFF]/55 lg:hover:bg-[#1B2130]"
+                      className={`group flex items-center justify-between rounded-[10px] ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} border border-white/10 bg-[#161A24]/90 px-4.5 py-4 text-[15px] font-semibold text-white transition-all duration-250 lg:hover:-translate-y-0.5 lg:hover:border-[#3B5BFF]/55 lg:hover:bg-[#1B2130]`}
                     >
                       <span className="flex items-center gap-2.5">
                         <span
