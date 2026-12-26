@@ -2,7 +2,7 @@
 
 import { WebsiteDevelopmentPreview } from "./WebsiteDevelopmentPreview";
 import { WebApplicationDashboardPreview } from "./WebApplicationDashboardPreview";
-import { DesktopApplicationPreview } from "./DesktopApplicationPreview";
+import { DesktopAppPreview } from "./DesktopAppPreview";
 import { MobileApplicationPreview } from "./MobileApplicationPreview";
 import { AiAutomationPreview } from "./AiAutomationPreview";
 import { AiVideoPreview } from "./AiVideoPreview";
@@ -21,7 +21,7 @@ export function ServiceShowcase({ slug }: ServiceShowcaseProps) {
   }
 
   if (slug === "desktop-application-development") {
-    return <DesktopApplicationPreview />;
+    return <DesktopAppPreview />;
   }
 
   if (slug === "mobile-app-development") {

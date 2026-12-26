@@ -3,7 +3,7 @@ import { ArrowRight, CheckCircle2, AlertTriangle, Users, Wrench } from "lucide-r
 import { SERVICES, type ServiceDefinition } from "@/data/services";
 import { WebsiteDevelopmentPreview } from "./WebsiteDevelopmentPreview";
 import { WebApplicationDashboardPreview } from "./WebApplicationDashboardPreview";
-import { DesktopApplicationPreview } from "./DesktopApplicationPreview";
+import { DesktopAppPreview } from "./DesktopAppPreview";
 import { MobileApplicationPreview } from "./MobileApplicationPreview";
 import { AiAutomationPreview } from "./AiAutomationPreview";
 import { AiVideoPreview } from "./AiVideoPreview";
@@ -22,7 +22,7 @@ function renderServicePreview(slug: string) {
     case "web-application-development":
       return <WebApplicationDashboardPreview />;
     case "desktop-application-development":
-      return <DesktopApplicationPreview />;
+      return <DesktopAppPreview />;
     case "mobile-app-development":
       return <MobileApplicationPreview />;
     case "ai-business-automation":
