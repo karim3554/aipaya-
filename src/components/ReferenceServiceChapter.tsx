@@ -6,6 +6,7 @@ import { getServiceTheme } from "@/data/serviceThemes";
 import { Reveal } from "./Reveal";
 import { Fan3DShowcase, Tilt3DStage } from "./Service3DMotion";
 import { SERVICE_SPLIT_TITLES, getServiceFanCards } from "./ServiceFanCards";
+import { WebsiteBrowserComposition } from "./WebsiteBrowserComposition";
 
 /* Suitable realistic imagery per service — architecture, interfaces, devices,
    operations and studio equipment only. No people, no women, no copied
@@ -120,6 +121,9 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
       {/* Full-bleed service scene: image fills the whole service area */}
       <Reveal variant="scale" className="mt-10 w-full">
         <Tilt3DStage className="full-bleed-visual">
+          {service.slug === "website-development" ? (
+            <WebsiteBrowserComposition variant="hero" />
+          ) : (
           <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={img.hero} alt={img.alt} className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
@@ -130,6 +134,7 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
             </figcaption>
             <span className="absolute right-5 top-5 rounded-full bg-white/90 px-3.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-[#0C1220]">Concept interface</span>
           </figure>
+          )}
         </Tilt3DStage>
       </Reveal>
 
@@ -149,8 +154,12 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
             <Reveal key={form.title} variant="up">
               <article className={`grid items-center gap-8 lg:grid-cols-2 lg:gap-14 ${i % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
                 <figure className="overflow-hidden rounded-[20px] shadow-[0_30px_60px_-30px_rgba(12,24,56,0.35)]">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />
+                  {service.slug === "website-development" ? (
+                    <WebsiteBrowserComposition variant={(["projects", "studio", "responsive"] as const)[i]} />
+                  ) : (
+                    /* eslint-disable-next-line @next/next/no-img-element */
+                    <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />
+                  )}
                 </figure>
                 <div>
                   <p style={{ color: accent }} className="font-mono text-[13px] font-bold">0{i + 1}</p>
