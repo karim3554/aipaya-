@@ -1,7 +1,7 @@
 "use client";
 
 import { WebsiteDevelopmentPreview } from "./WebsiteDevelopmentPreview";
-import { WebApplicationPreview } from "./WebApplicationPreview";
+import { WebApplicationDashboardPreview } from "./WebApplicationDashboardPreview";
 import { DesktopApplicationPreview } from "./DesktopApplicationPreview";
 import { MobileApplicationPreview } from "./MobileApplicationPreview";
 import { AiAutomationPreview } from "./AiAutomationPreview";
@@ -17,7 +17,7 @@ export function ServiceShowcase({ slug }: ServiceShowcaseProps) {
   }
 
   if (slug === "web-application-development") {
-    return <WebApplicationPreview />;
+    return <WebApplicationDashboardPreview />;
   }
 
   if (slug === "desktop-application-development") {

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, AlertTriangle, Users, Wrench } from "lucide-react";
 import { SERVICES, type ServiceDefinition } from "@/data/services";
 import { WebsiteDevelopmentPreview } from "./WebsiteDevelopmentPreview";
-import { WebApplicationPreview } from "./WebApplicationPreview";
+import { WebApplicationDashboardPreview } from "./WebApplicationDashboardPreview";
 import { DesktopApplicationPreview } from "./DesktopApplicationPreview";
 import { MobileApplicationPreview } from "./MobileApplicationPreview";
 import { AiAutomationPreview } from "./AiAutomationPreview";
@@ -20,7 +20,7 @@ function renderServicePreview(slug: string) {
     case "website-development":
       return <WebsiteDevelopmentPreview />;
     case "web-application-development":
-      return <WebApplicationPreview />;
+      return <WebApplicationDashboardPreview />;
     case "desktop-application-development":
       return <DesktopApplicationPreview />;
     case "mobile-app-development":
@@ -193,7 +193,7 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
 
           {/* Full-Width 3D Scroll-Tilting Interactive Product Stage */}
           <div className="mt-10 sm:mt-12">
-            {service.slug === "website-development" ? (
+            {service.slug === "website-development" || service.slug === "web-application-development" ? (
               renderServicePreview(service.slug)
             ) : (
               <Tilt3DStage>{renderServicePreview(service.slug)}</Tilt3DStage>

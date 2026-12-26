@@ -7,6 +7,7 @@ import { Reveal } from "./Reveal";
 import { Fan3DShowcase, Tilt3DStage } from "./Service3DMotion";
 import { SERVICE_SPLIT_TITLES, getServiceFanCards } from "./ServiceFanCards";
 import { WebsiteBrowserComposition } from "./WebsiteBrowserComposition";
+import { WebAppDashboardComposition } from "./WebAppDashboardComposition";
 
 /* Suitable realistic imagery per service — architecture, interfaces, devices,
    operations and studio equipment only. No people, no women, no copied
@@ -124,6 +125,10 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
           <div className="full-bleed-visual">
             <WebsiteBrowserComposition variant="hero" />
           </div>
+        ) : service.slug === "web-application-development" ? (
+          <div className="full-bleed-visual">
+            <WebAppDashboardComposition variant="hero" />
+          </div>
         ) : (
         <Tilt3DStage className="full-bleed-visual">
           <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
@@ -158,6 +163,8 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
                 <figure className="overflow-hidden rounded-[20px] shadow-[0_30px_60px_-30px_rgba(12,24,56,0.35)]">
                   {service.slug === "website-development" ? (
                     <WebsiteBrowserComposition variant={(["projects", "studio", "responsive"] as const)[i]} />
+                  ) : service.slug === "web-application-development" ? (
+                    <WebAppDashboardComposition variant="form" />
                   ) : (
                     /* eslint-disable-next-line @next/next/no-img-element */
                     <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />
