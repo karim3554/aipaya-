@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Archivo, Newsreader, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
+import { Archivo, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -15,22 +15,10 @@ const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   display: "swap",
 });
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-syne",
-  subsets: ["latin"],
-  display: "swap",
-});
 const archivoMonument = Archivo({
   variable: "--font-archivo-monument",
   subsets: ["latin"],
   axes: ["wdth"],
-  display: "swap",
-});
-const newsreaderItalic = Newsreader({
-  variable: "--font-newsreader",
-  subsets: ["latin"],
-  style: ["italic"],
-  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -67,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AIPaya | Digital Development & Creative Technology Agency",
     description:
-      "Websites, web & mobile applications, desktop software, AI business automation, and AI video production.",
+      "Websites and applications. AI automation and commercial video.",
     images: [SITE_CONFIG.defaultOgImage],
   },
 };
@@ -79,7 +67,7 @@ export default function RootLayout({
   const plausibleDomain = process.env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN;
 
   return (
-    <html lang="en" className={`${plusJakarta.variable} ${spaceGrotesk.variable} ${archivoMonument.variable} ${newsreaderItalic.variable}`}>
+    <html lang="en" className={`${plusJakarta.variable} ${archivoMonument.variable}`}>
       <body className={`${plusJakarta.className} flex min-h-screen flex-col bg-surface text-ink antialiased`}>
         <SmoothScrollController />
         <JsonLd data={[organizationSchema(), websiteSchema()]} />

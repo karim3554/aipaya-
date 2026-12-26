@@ -91,7 +91,7 @@ export function HeroReel() {
             </h1>
 
             <p className="hero-copy-enter mt-5 max-w-[42ch] text-[16.5px] font-medium leading-[1.62] tracking-[-0.008em] text-[#2D3446] sm:mt-6 sm:text-[18px] xl:text-[18.5px]">
-              Websites, software, and AI automation for founders and growing teams that win clients and save hours.
+              Digital products for founders and growing teams. Built to win clients and save hours.
             </p>
 
             {/* Primary & Secondary Hero CTAs + Reassurance Micro-line */}
@@ -115,7 +115,7 @@ export function HeroReel() {
                 </Link>
               </div>
               <p className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] font-medium text-[#363D4E]/85">
-                Share a brief or request a short call · Written reply within 1 business day · No obligation
+                Written reply within one business day. No obligation.
               </p>
             </div>
           </div>

@@ -169,7 +169,7 @@ export function ScrollLitStatement({
         <em
           style={{
             color: accentColor,
-            fontFamily: "var(--font-newsreader), Georgia, serif",
+            fontFamily: "inherit",
           }}
           className="font-normal italic tracking-[-0.01em]"
         >
@@ -296,7 +296,7 @@ export function Fan3DShowcase({
             <em
               style={{
                 color: accentColor,
-                fontFamily: "var(--font-newsreader), Georgia, serif",
+                fontFamily: "inherit",
               }}
               className="font-normal italic tracking-[-0.01em]"
             >

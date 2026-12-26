@@ -1350,7 +1350,7 @@ function AiAutomationScene() {
                 )}
               </div>
               <div className="mt-0.5 truncate font-mono text-[6.8px] text-emerald-100/70 sm:text-[7.5px]">
-                {actionsExecuted ? "Brief sent" : "Slack / Email"}
+                {actionsExecuted ? "Brief sent" : "Slack and email"}
               </div>
             </div>
           </div>

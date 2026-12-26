@@ -102,7 +102,7 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
               <h1
                 style={{
                   fontFamily:
-                    "var(--font-archivo-monument), var(--font-syne), system-ui, -apple-system, sans-serif",
+                    "var(--font-archivo-monument), system-ui, -apple-system, sans-serif",
                 }}
                 className="mt-3.5 text-[clamp(2.5rem,5.4vw,4.75rem)] font-monument font-black leading-[0.98] tracking-[-0.04em] text-[#0C1220]"
               >
@@ -111,7 +111,7 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
                   <em
                     style={{
                       color: split.accent,
-                      fontFamily: "var(--font-newsreader), Georgia, serif",
+                      fontFamily: "inherit",
                     }}
                     className="font-normal italic tracking-[-0.015em]"
                   >

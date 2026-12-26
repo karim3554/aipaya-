@@ -30,9 +30,12 @@
   --ink: #111318;
   --ink-muted: #3e4350;
   --ink-subtle: #636978;
-  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-text: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-spring: cubic-bezier(0.34, 1.35, 0.64, 1);
+  --ease-expo: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-unified: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-micro: 200ms;
+  --dur-section: 420ms;
+  --ease-text: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 @theme inline {
@@ -52,9 +55,9 @@
   --color-ink-muted: var(--ink-muted);
   --color-ink-subtle: var(--ink-subtle);
   --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-syne), system-ui, -apple-system, sans-serif;
-  --font-monument: var(--font-archivo-monument), var(--font-syne), system-ui, -apple-system, sans-serif;
-  --font-editorial-serif: var(--font-newsreader), Georgia, serif;
+  --font-display: var(--font-archivo-monument), system-ui, -apple-system, sans-serif;
+  --font-monument: var(--font-archivo-monument), system-ui, -apple-system, sans-serif;
+  --font-editorial-serif: var(--font-jakarta), system-ui, sans-serif;
   --font-mono: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
@@ -84,7 +87,7 @@ body {
 }
 
 h1, h2, h3, h4, .font-display {
-  font-family: var(--font-syne), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-archivo-monument), system-ui, -apple-system, sans-serif;
   font-feature-settings: "ss01" 1, "cv01" 1;
   letter-spacing: -0.032em;
   text-wrap: balance;
@@ -214,7 +217,7 @@ h3 {
 
 /* Monumental Archivo Black Expanded Display Titles — smooth geometric curves, heavy weight 900, wide wdth 118, zero clipping */
 .monument-heading {
-  font-family: var(--font-archivo-monument), var(--font-syne), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-archivo-monument), system-ui, -apple-system, sans-serif;
   font-weight: 900;
   font-stretch: 118%;
   font-variation-settings: "wght" 900, "wdth" 118;
@@ -789,4 +792,12 @@ section[id], article[id] { scroll-margin-top: 104px; }
   border-left: none !important;
   border-right: none !important;
   max-height: 88svh;
+}
+
+/* Unified motion and type system */
+p { text-wrap: pretty; }
+dd, td, .tabular { font-variant-numeric: tabular-nums; }
+a, button { transition-duration: var(--dur-micro); transition-timing-function: var(--ease-unified); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

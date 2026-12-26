@@ -38,14 +38,14 @@ export default function ServicesPage() {
           <h1
             style={{
               fontFamily:
-                "var(--font-archivo-monument), var(--font-syne), system-ui, -apple-system, sans-serif",
+                "var(--font-archivo-monument), system-ui, -apple-system, sans-serif",
             }}
             className="mt-4 font-monument text-[clamp(2.5rem,7.2vw,5.4rem)] font-black leading-[0.98] tracking-[-0.04em] text-[#0C1220]"
           >
             <span className="hero-line-1 block">Six services,</span>
             <em
               style={{
-                fontFamily: "var(--font-newsreader), Georgia, serif",
+                fontFamily: "inherit",
               }}
               className="hero-line-2 block font-normal italic tracking-[-0.02em] text-[#2447F9]"
             >

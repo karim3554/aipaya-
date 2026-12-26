@@ -26,7 +26,7 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
       "https://images.unsplash.com/photo-1547658719-da2b51169166?q=90&w=1800&auto=format&fit=crop",
     ],
     caption: "Designed like architecture.",
-    sub: "Structure, light and space — composed around your business, then engineered to convert.",
+    sub: "Structure and light composed around your business.",
   },
   "web-application-development": {
     hero: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=90&w=2560&auto=format&fit=crop",
@@ -37,7 +37,7 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
       "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=90&w=1800&auto=format&fit=crop",
     ],
     caption: "Your business, on one screen.",
-    sub: "Revenue, clients and tasks — live, legible, and built around how you actually work.",
+    sub: "Revenue and clients and tasks. Live and legible.",
   },
   "desktop-application-development": {
     hero: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=90&w=2560&auto=format&fit=crop",
@@ -48,7 +48,7 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
       "https://images.unsplash.com/photo-1518770660439-4636190af475?q=90&w=1800&auto=format&fit=crop",
     ],
     caption: "Every vehicle, every route.",
-    sub: "One window for the map, one for dispatch — the whole operation under your hand.",
+    sub: "The whole operation under your hand.",
   },
   "mobile-app-development": {
     hero: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=90&w=2560&auto=format&fit=crop",
@@ -59,7 +59,7 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
       "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=90&w=1800&auto=format&fit=crop",
     ],
     caption: "In their pocket, on their mind.",
-    sub: "Booking, ordering and loyalty in a few taps — beautiful enough to open just to look at it.",
+    sub: "Booking and ordering in a few taps.",
   },
   "ai-business-automation": {
     hero: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=90&w=2560&auto=format&fit=crop",
@@ -70,7 +70,7 @@ const IMAGES: Record<string, { hero: string; alt: string; forms: string[]; capti
       "https://images.unsplash.com/photo-1555255707-c07966088b7b?q=90&w=1800&auto=format&fit=crop",
     ],
     caption: "The busywork, handled.",
-    sub: "Triage, data entry and document handoffs run themselves — with your team approving what matters.",
+    sub: "Routine handoffs run themselves. Your team approves what matters.",
   },
   "ai-video-creative-production": {
     hero: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=90&w=2560&auto=format&fit=crop",
@@ -94,7 +94,7 @@ const SURFACES: Record<string, string> = {
   "ai-video-creative-production": "bg-[linear-gradient(155deg,#FFF5F5_0%,#FDEAEC_100%)]",
 };
 
-export function ReferenceServiceChapter({ service }: { service: ServiceDefinition }) {
+export function ReferenceServiceChapter({ service, compact = false }: { service: ServiceDefinition; compact?: boolean }) {
   const theme = getServiceTheme(service.slug);
   const split = SERVICE_SPLIT_TITLES[service.slug] ?? { bold: service.shortTitle, italic: "", accent: theme.accent, statementLead: service.headline, statementItalic: "", statementSub: service.summary };
   const accent = split.accent;
@@ -108,11 +108,11 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
       <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8">
         <Reveal variant="up">
           <p style={{ color: accent }} className="font-mono text-[12.5px] font-semibold uppercase tracking-[0.14em]">
-            Service {service.number} · {theme.disciplineTag}
+            Service {service.number}
           </p>
           <h2 className="mt-3 font-monument text-[clamp(2.6rem,6vw,5.2rem)] font-black leading-[0.98] tracking-[-0.04em]">
             {split.bold}{" "}
-            {split.italic ? <em style={{ color: accent, fontFamily: "var(--font-newsreader), Georgia, serif" }} className="font-normal italic">{split.italic}</em> : null}
+            {split.italic ? <em style={{ color: accent, fontFamily: "inherit" }} className="font-normal italic">{split.italic}</em> : null}
           </h2>
           <p className="mt-5 max-w-[58ch] text-[18px] leading-[1.65] text-[#363D4E] sm:text-[20px]">{service.headline}.</p>
           <dl className="mt-8 grid grid-cols-3 gap-6 border-y border-[#111318]/12 py-6">
@@ -165,12 +165,13 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
         )}
       </Reveal>
 
+      {!compact && (<>
       <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8">
         <Reveal variant="up">
           <p style={{ color: accent }} className="mt-16 font-mono text-[12px] font-semibold uppercase tracking-[0.14em]">Why it matters</p>
           <h3 className="mt-3 max-w-[22ch] font-display text-[clamp(1.9rem,4vw,3.4rem)] font-bold leading-[1.12] tracking-[-0.03em]">
             {split.statementLead}{" "}
-            {split.statementItalic ? <em style={{ color: accent, fontFamily: "var(--font-newsreader), Georgia, serif" }} className="font-normal italic">{split.statementItalic}</em> : null}
+            {split.statementItalic ? <em style={{ color: accent, fontFamily: "inherit" }} className="font-normal italic">{split.statementItalic}</em> : null}
           </h3>
           <p className="mt-4 max-w-[62ch] text-[17px] leading-[1.65] text-[#363D4E]">{split.statementSub}</p>
         </Reveal>
@@ -219,9 +220,9 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
       <div className="mt-16">
         <Fan3DShowcase
           kicker="One service, three forms"
-          headingLead="Scroll — watch it"
+          headingLead="Watch it"
           headingItalic="open up"
-          note={`${forms.map((f) => f.title).join(" · ")} — from ${price}, in ${timeline}.`}
+          note={`From ${price}. Delivered in ${timeline}.`}
           accentColor={accent}
           cards={getServiceFanCards(service.slug)}
         />
@@ -230,7 +231,7 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
       <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8">
         <Reveal variant="up">
           <p style={{ color: accent }} className="mt-16 font-mono text-[12px] font-semibold uppercase tracking-[0.14em]">What you receive</p>
-          <h3 className="mt-3 font-display text-[clamp(1.8rem,3.6vw,3rem)] font-bold tracking-[-0.03em]">Everything included, <em style={{ color: accent, fontFamily: "var(--font-newsreader), Georgia, serif" }} className="font-normal italic">agreed in writing</em></h3>
+          <h3 className="mt-3 font-display text-[clamp(1.8rem,3.6vw,3rem)] font-bold tracking-[-0.03em]">Everything included. <em style={{ color: accent, fontFamily: "inherit" }} className="font-normal italic">agreed in writing</em></h3>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {service.deliverables.slice(0, 4).map((d, i) => (
               <li key={d} className="rounded-[16px] border border-[#111318]/10 bg-white/85 p-5">
@@ -242,7 +243,7 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
         </Reveal>
 
         <Reveal variant="up">
-          <p style={{ color: accent }} className="mt-16 font-mono text-[12px] font-semibold uppercase tracking-[0.14em]">How it runs · {timeline}</p>
+          <p style={{ color: accent }} className="mt-16 font-mono text-[12px] font-semibold uppercase tracking-[0.14em]">How it runs</p>
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {service.process.map((step) => (
               <li key={step.step} className="rounded-[16px] border border-[#111318]/10 bg-white/70 p-5">
@@ -257,9 +258,9 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
         <Reveal variant="up">
           <div className="mt-16 flex flex-col items-start justify-between gap-6 rounded-[24px] bg-white/85 p-7 shadow-[0_24px_50px_-30px_rgba(12,24,56,0.35)] sm:p-10 lg:flex-row lg:items-center">
             <div>
-              <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.14em] text-[#4A5060]">{service.shortTitle} · from {price} · {timeline}</p>
+              <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.14em] text-[#4A5060]">{service.shortTitle} from {price}</p>
               <h3 className="mt-2 font-display text-[28px] font-bold tracking-[-0.02em] sm:text-[36px]">Start with a written scope.</h3>
-              <p className="mt-2 max-w-[52ch] text-[15.5px] leading-relaxed text-[#363D4E]">{service.pricingNote}. Share a brief or request a short call — a direct reply within one business day, no obligation.</p>
+              <p className="mt-2 max-w-[52ch] text-[15.5px] leading-relaxed text-[#363D4E]">{service.pricingNote}. A direct reply within one business day. No obligation.</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <Link href={`/quote?service=${encodeURIComponent(service.quoteOption)}`} className="btn-studio inline-flex min-h-[52px] items-center gap-2 rounded-full bg-[#111318] px-7 text-[15px] font-semibold text-white hover:bg-[#2447F9]">
@@ -272,6 +273,13 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
           </div>
         </Reveal>
       </div>
+      </>)}
+      {compact && (
+        <div className="mx-auto flex w-full max-w-[1400px] flex-wrap items-center justify-between gap-4 px-5 pt-8 sm:px-8">
+          <p className="max-w-[52ch] text-[16px] leading-relaxed text-[#363D4E]">{service.summary}</p>
+          <Link href={`/services/${service.slug}`} className="btn-studio inline-flex min-h-[50px] items-center gap-2 rounded-full bg-[#111318] px-6 text-[15px] font-semibold text-white hover:bg-[#2447F9]">Explore {service.shortTitle} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+        </div>
+      )}
     </section>
   );
 }

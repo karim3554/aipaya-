@@ -32,7 +32,7 @@ export function HomeServicesStage() {
 
             <Reveal variant="up" delay={70}>
               <p className="mt-3.5 max-w-[52ch] text-[17px] leading-[1.6] text-[#111318]/72 sm:text-[18px]">
-                Custom websites, software platforms, guarded AI workflows, and commercial film—built around clear business outcomes.
+                One strong scene per service. Full detail lives on each service page.
               </p>
             </Reveal>
           </div>
@@ -52,7 +52,7 @@ export function HomeServicesStage() {
       {/* Six Full-Width Unified Editorial Chapters */}
       <div>
         {SERVICES.map((service) => (
-          <ReferenceServiceChapter key={service.slug} service={service} />
+          <ReferenceServiceChapter key={service.slug} service={service} compact />
         ))}
       </div>
     </section>
