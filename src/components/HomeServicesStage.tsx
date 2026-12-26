@@ -151,14 +151,15 @@ function ServiceChapter({ service }: { service: ServiceDefinition }) {
           </div>
         </Reveal>
 
-        {/* Full-Width 3D Scroll-Tilting Product Stage */}
-        <div className="mt-10 sm:mt-12">
-          <Reveal variant="scale">
-            <Tilt3DStage>
-              <EditorialServiceVisual slug={service.slug} surface="light" />
-            </Tilt3DStage>
-          </Reveal>
-        </div>
+      </div>
+      <div className="mt-10 w-full sm:mt-12">
+        <Reveal variant="scale">
+          <Tilt3DStage className="full-bleed-visual">
+            <EditorialServiceVisual slug={service.slug} surface="light" />
+          </Tilt3DStage>
+        </Reveal>
+      </div>
+      <div className="mx-auto w-full max-w-[1400px] px-5 sm:px-8">
 
         {/* Concise 3-Item Horizontal Scope Strip Below Stage */}
         <ul className="mt-7 grid grid-cols-1 gap-3 border-t border-[#111318]/10 pt-6 sm:grid-cols-3 sm:gap-6">

@@ -35,26 +35,34 @@ export function Tilt3DStage({
     if (reduced) return;
 
     let rafId = 0;
-    let curRY = 0;
-    let curRX = 0;
+    let curRY = -2.2;
+    let curRX = 1.2;
+    let pointerRY = 0;
+    let pointerRX = 0;
+    const onPointer = (e: PointerEvent) => {
+      const r = wrap.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      pointerRY = ((e.clientX / window.innerWidth) - 0.5) * 3.2;
+      pointerRX = (0.5 - (e.clientY / window.innerHeight)) * 1.8;
+    };
+    window.addEventListener("pointermove", onPointer, { passive: true });
 
     const update = () => {
       const vw = window.innerWidth;
       const vh = window.innerHeight;
       if (vw < 768) {
-        if (curRY !== 0 || curRX !== 0) {
-          curRY = 0;
-          curRX = 0;
-          frame.style.transform = "";
-        }
+        curRY += (-1.4 - curRY) * 0.08;
+        curRX += (0.8 - curRX) * 0.08;
+        frame.style.transform = `rotateY(${curRY.toFixed(2)}deg) rotateX(${curRX.toFixed(2)}deg)`;
+        rafId = window.requestAnimationFrame(update);
         return;
       }
 
       const r = wrap.getBoundingClientRect();
       if (r.bottom >= -120 && r.top <= vh + 120) {
         const p = clamp((vh - r.top) / (vh + r.height), 0, 1);
-        const targetRY = -5.2 + p * 10.4;
-        const targetRX = 2.8 - p * 5.6;
+        const targetRY = -4.6 + p * 7.2 + pointerRY;
+        const targetRX = 2.4 - p * 3.4 + pointerRX;
         curRY += (targetRY - curRY) * 0.12;
         curRX += (targetRX - curRX) * 0.12;
         frame.style.transform = `rotateY(${curRY.toFixed(2)}deg) rotateX(${curRX.toFixed(2)}deg)`;
@@ -65,6 +73,7 @@ export function Tilt3DStage({
     rafId = window.requestAnimationFrame(update);
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("pointermove", onPointer);
       if (frame) frame.style.transform = "";
     };
   }, []);
@@ -215,7 +224,7 @@ export function Fan3DShowcase({
   note: string;
   accentColor?: string;
   bgClass?: string;
-  cards: [FanCardData, FanCardData, FanCardData];
+  cards: FanCardData[];
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -225,7 +234,7 @@ export function Fan3DShowcase({
     if (!sec || typeof window === "undefined") return;
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const dirs = [-1, 0, 1];
+    const dirs = cards.map((_, i) => i - (cards.length - 1) / 2);
     let rafId = 0;
     let curE = reduced ? 1 : 0;
 
@@ -239,15 +248,15 @@ export function Fan3DShowcase({
         const targetE = reduced ? 1 : smoothstep(clamp(rawP / 0.72, 0, 1));
         curE += (targetE - curE) * (reduced ? 1 : 0.14);
 
-        const spread = vw < 640 ? 22 : vw < 1024 ? 44 : 58;
+        const spread = cards.length > 3 ? (vw < 640 ? 13 : vw < 1024 ? 24 : 31) : (vw < 640 ? 22 : vw < 1024 ? 44 : 58);
         cardRefs.current.forEach((cardEl, idx) => {
           if (!cardEl) return;
           const dir = dirs[idx];
           const x = dir * spread * curE;
-          const ry = dir * -19 * curE;
-          const rz = dir * 3.2 * curE;
-          const y = dir === 0 ? (1 - curE) * 20 : Math.abs(dir) * 26 * curE;
-          const scale = dir === 0 ? 0.92 + 0.08 * curE : 0.9 + 0.05 * curE;
+          const ry = dir * (cards.length > 3 ? -11 : -19) * curE;
+          const rz = dir * (cards.length > 3 ? 1.9 : 3.2) * curE;
+          const y = Math.abs(dir) * (cards.length > 3 ? 17 : 26) * curE + (1 - curE) * 14;
+          const scale = (cards.length > 3 ? 0.94 : 0.92) + 0.06 * curE - Math.abs(dir) * 0.012 * curE;
           cardEl.style.transform = `translate(-50%, -50%) translateX(${x.toFixed(2)}%) translateY(${y.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
         });
       }
@@ -258,9 +267,9 @@ export function Fan3DShowcase({
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
     };
-  }, []);
+  }, [cards.length]);
 
-  const zIndices = [10, 30, 20];
+  const zIndices = cards.map((_, i) => 40 - Math.abs(i - (cards.length - 1) / 2) * 4);
 
   return (
     <section
@@ -306,7 +315,7 @@ export function Fan3DShowcase({
                 transform: "translate(-50%, -50%)",
                 transformStyle: "preserve-3d",
               }}
-              className={`absolute top-1/2 left-1/2 flex h-[285px] w-[240px] flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform sm:h-[345px] sm:w-[330px] lg:h-[390px] lg:w-[390px] ${card.bgClass}`}
+              className={`absolute top-1/2 left-1/2 flex h-[285px] ${cards.length > 3 ? "w-[205px] sm:w-[265px] lg:w-[305px]" : "w-[240px] sm:w-[330px] lg:w-[390px]"} flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform sm:h-[345px] lg:h-[390px] ${card.bgClass}`}
             >
               <div className="relative flex flex-1 flex-col overflow-hidden">
                 {card.content}

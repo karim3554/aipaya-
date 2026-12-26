@@ -779,3 +779,14 @@ footer :focus-visible,
     transform: none !important;
   }
 }
+
+/* Full-bleed service stage + anchor offset under fixed header (2026-12-26) */
+html { scroll-padding-top: 104px; }
+section[id], article[id] { scroll-margin-top: 104px; }
+.full-bleed-visual { width: 100vw; max-width: 100vw; margin-left: calc(50% - 50vw); }
+.full-bleed-visual > div > * {
+  border-radius: 0 !important;
+  border-left: none !important;
+  border-right: none !important;
+  max-height: 88svh;
+}

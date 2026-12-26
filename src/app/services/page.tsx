@@ -49,15 +49,12 @@ export const metadata: Metadata = {
 };
 
 export default function ServicesPage() {
-  const crossAgencyCards: [
-    ReturnType<typeof getServiceFanCards>[0],
-    ReturnType<typeof getServiceFanCards>[0],
-    ReturnType<typeof getServiceFanCards>[0],
-  ] = [
-    getServiceFanCards("website-development")[0],
-    getServiceFanCards("web-application-development")[0],
-    getServiceFanCards("ai-business-automation")[0],
-  ];
+  const crossAgencyCards = SERVICES.map((service) => ({
+    ...getServiceFanCards(service.slug)[0],
+    id: `fan-${service.slug}`,
+    tag: service.number,
+    title: service.shortTitle,
+  }));
 
   return (
     <>
@@ -197,7 +194,7 @@ export default function ServicesPage() {
           <section
             key={service.slug}
             id={service.slug}
-            className={`scroll-mt-[88px] overflow-x-clip border-b border-[#111318]/10 py-20 text-[#0C1220] sm:py-24 lg:py-28 ${surfaceClass}`}
+            className={`scroll-mt-[104px] overflow-x-clip border-b border-[#111318]/10 py-20 text-[#0C1220] sm:py-24 lg:py-28 ${surfaceClass}`}
           >
             <div className="mx-auto w-full max-w-[1420px] px-5 sm:px-8">
               <article className="flex flex-col">
@@ -305,15 +302,16 @@ export default function ServicesPage() {
                   </div>
                 </Reveal>
 
-                {/* Full-Width 3D Scroll-Tilting Product Stage */}
-                <Reveal variant="scale" className="mt-10 sm:mt-12">
-                  <Tilt3DStage>
-                    <EditorialServiceVisual
-                      slug={service.slug}
-                      surface="light"
-                    />
-                  </Tilt3DStage>
-                </Reveal>
+              </article>
+            </div>
+            {/* True full-bleed 3D stage: edge to edge, no container margins */}
+            <Reveal variant="scale" className="mt-10 w-full sm:mt-12">
+              <Tilt3DStage className="full-bleed-visual">
+                <EditorialServiceVisual slug={service.slug} surface="light" />
+              </Tilt3DStage>
+            </Reveal>
+            <div className="mx-auto w-full max-w-[1420px] px-5 sm:px-8">
+              <article className="flex flex-col">
 
                 {/* 3-Item Horizontal Deliverables Strip */}
                 <ul className="mt-7 grid grid-cols-1 gap-3 border-t border-[#111318]/10 pt-6 sm:grid-cols-3 sm:gap-6">
