@@ -4,7 +4,7 @@ import { SERVICES, type ServiceDefinition } from "@/data/services";
 import { WebsiteDevelopmentPreview } from "./WebsiteDevelopmentPreview";
 import { WebApplicationDashboardPreview } from "./WebApplicationDashboardPreview";
 import { DesktopAppPreview } from "./DesktopAppPreview";
-import { MobileApplicationPreview } from "./MobileApplicationPreview";
+import { MobileAppPreview } from "./MobileAppPreview";
 import { AiAutomationPreview } from "./AiAutomationPreview";
 import { AiVideoPreview } from "./AiVideoPreview";
 import { Tilt3DStage, ScrollLitStatement, Fan3DShowcase } from "./Service3DMotion";
@@ -24,7 +24,7 @@ function renderServicePreview(slug: string) {
     case "desktop-application-development":
       return <DesktopAppPreview />;
     case "mobile-app-development":
-      return <MobileApplicationPreview />;
+      return <MobileAppPreview />;
     case "ai-business-automation":
       return <AiAutomationPreview />;
     default:
@@ -193,7 +193,7 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
 
           {/* Full-Width 3D Scroll-Tilting Interactive Product Stage */}
           <div className="mt-10 sm:mt-12">
-            {service.slug === "website-development" || service.slug === "web-application-development" ? (
+            {service.slug === "website-development" || service.slug === "web-application-development" || service.slug === "desktop-application-development" || service.slug === "mobile-app-development" ? (
               renderServicePreview(service.slug)
             ) : (
               <Tilt3DStage>{renderServicePreview(service.slug)}</Tilt3DStage>
