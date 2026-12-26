@@ -1,12 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight, Lock } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 /**
- * Premium service-specific visual for Website Development:
- * a sophisticated browser window presenting an architectural studio website.
- * Illustrative composition only — no client logo or portfolio claim.
+ * Website Development visual per Akram correction:
+ * the building image covers the ENTIRE allocated area edge-to-edge,
+ * with the writing overlaid on top of the image in big type.
+ * No white area, no browser window inside margins.
+ * Illustrative concept only — no client logo or portfolio claim, no people.
  */
 export function WebsiteBrowserComposition({
   variant = "hero",
@@ -16,92 +18,53 @@ export function WebsiteBrowserComposition({
   if (variant !== "hero") return <WebsiteDetailComposition variant={variant} />;
 
   return (
-    <div className="relative h-full min-h-[460px] w-full overflow-hidden bg-white sm:min-h-[560px]">
-      {/* quiet architectural grid, slate on off-white */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.35] [background-image:linear-gradient(to_right,rgba(71,85,105,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(71,85,105,0.06)_1px,transparent_1px)] [background-size:72px_72px]"
+    <figure className="relative h-[78svh] min-h-[520px] w-full overflow-hidden">
+      {/* Building image covering the whole area, edge to edge */}
+      <Image
+        src="/images/preview-arch-pavilion.webp"
+        alt="Cinematic modern architectural building in soft daylight"
+        fill
+        priority
+        quality={92}
+        sizes="100vw"
+        className="object-cover"
       />
-      {/* secondary window, controlled depth */}
-      <div
-        aria-hidden="true"
-        className="absolute right-0 top-0 hidden h-[42%] w-[30%] overflow-hidden border-b border-l border-slate-300/70 bg-white lg:block"
-      >
-        <div className="flex h-8 items-center gap-1.5 border-b border-slate-200 bg-[#F8FAFC] px-3">
-          <span className="h-2 w-2 rounded-full bg-slate-300" />
-          <span className="h-2 w-2 rounded-full bg-slate-300" />
-          <span className="h-2 w-2 rounded-full bg-slate-300" />
-        </div>
-        <div className="relative h-[calc(100%-2rem)]">
-          <Image src="/images/preview-arch-interior.webp" alt="" fill quality={90} sizes="480px" className="object-cover" />
-        </div>
+      {/* readability scrim only, image stays fully visible */}
+      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#0B1526]/72 via-[#0B1526]/18 to-[#0B1526]/28" />
+
+      {/* top bar over the image */}
+      <div className="absolute inset-x-0 top-0 flex items-center justify-between px-10 py-8 text-white sm:px-14 lg:px-20">
+        <p className="font-display text-[14px] font-bold uppercase tracking-[0.32em]">Atelier</p>
+        <nav aria-hidden="true" className="hidden gap-8 text-[13px] font-medium text-white/85 sm:flex">
+          <span className="text-white">Projects</span>
+          <span>Studio</span>
+          <span>Journal</span>
+          <span>Contact</span>
+        </nav>
+        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/75">Concept</span>
       </div>
 
-      {/* main browser window */}
-      <figure className="relative z-10 flex h-full min-h-[460px] w-full flex-col overflow-hidden bg-white sm:min-h-[560px]">
-        <div className="flex items-center gap-3 border-b border-slate-200 bg-[#F8FAFC] px-4 py-3 sm:px-5">
-          <span className="flex gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#94A3B8]" />
+      {/* BIG writing over the image */}
+      <figcaption className="absolute inset-x-0 bottom-0 px-10 pb-12 text-white sm:px-14 sm:pb-16 lg:px-20">
+        <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.22em] text-white/85">
+          Architecture &amp; Interiors
+        </p>
+        <p className="mt-4 max-w-[14ch] font-display text-[clamp(3rem,8.5vw,7.5rem)] font-black leading-[0.96] tracking-[-0.04em]">
+          Space, light, and structure.
+        </p>
+        <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-4">
+          <span className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-[13px] font-semibold text-slate-950">
+            View projects <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </span>
-          <span className="mx-auto flex w-full max-w-[420px] items-center justify-center gap-1.5 rounded-md bg-white px-3 py-1.5 font-mono text-[11px] text-slate-500 ring-1 ring-slate-200">
-            <Lock className="h-3 w-3" aria-hidden="true" />
-            architecture-studio.example
+          <p className="max-w-[42ch] text-[15px] leading-relaxed text-white/88 sm:text-[16px]">
+            Homes and workplaces composed around how people actually live, work, and gather.
+          </p>
+          <span className="ml-auto hidden font-mono text-[10.5px] uppercase tracking-[0.16em] text-white/75 lg:block">
+            Featured · Pavilion House · 2026
           </span>
-          <span className="hidden font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400 sm:block">Concept</span>
         </div>
-
-        <div className="grid flex-1 lg:grid-cols-[42%_58%]">
-          <div className="flex flex-col justify-between bg-[#FBFCFE] p-6 sm:p-9 lg:p-11">
-            <div>
-              <div className="flex items-center justify-between">
-                <p className="font-display text-[13px] font-bold uppercase tracking-[0.3em] text-slate-900">Atelier</p>
-                <nav aria-hidden="true" className="hidden gap-5 text-[12px] font-medium text-slate-500 sm:flex">
-                  <span className="text-slate-900">Projects</span>
-                  <span>Studio</span>
-                  <span>Journal</span>
-                  <span>Contact</span>
-                </nav>
-              </div>
-              <p className="mt-10 font-mono text-[10.5px] font-semibold uppercase tracking-[0.18em] text-[#2563EB] sm:mt-14">
-                Architecture &amp; Interiors
-              </p>
-              <p className="mt-4 font-display text-[38px] font-bold leading-[1.02] tracking-[-0.035em] text-slate-950 sm:text-[52px] lg:text-[58px]">
-                Space, light,
-                <br />
-                and structure.
-              </p>
-              <p className="mt-5 max-w-[34ch] text-[14.5px] leading-[1.65] text-slate-600 sm:text-[15.5px]">
-                Homes and workplaces composed around how people actually live, work, and gather.
-              </p>
-            </div>
-            <div className="mt-10 flex items-center justify-between border-t border-slate-200 pt-5">
-              <span className="inline-flex items-center gap-2 rounded-full bg-slate-950 px-4 py-2 text-[12px] font-semibold text-white">
-                View projects <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
-              <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-slate-400">Est. concept · 01</span>
-            </div>
-          </div>
-
-          <div className="relative min-h-[300px] sm:min-h-[420px] lg:min-h-[560px]">
-            <Image
-              src="/images/preview-arch-pavilion.webp"
-              alt="Cinematic modern architectural pavilion in soft daylight"
-              fill
-              quality={92}
-              sizes="(max-width: 1024px) 96vw, 640px"
-              className="object-cover"
-            />
-            <figcaption className="absolute bottom-4 left-4 flex items-center gap-3 rounded-lg bg-white/92 px-3.5 py-2.5 shadow-[0_16px_35px_-18px_rgba(15,35,65,0.45)] backdrop-blur">
-              <span className="font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-[#2563EB]">Featured</span>
-              <span className="text-[12.5px] font-semibold text-slate-900">Pavilion House</span>
-              <span className="text-[11.5px] text-slate-500">Residential · 2026</span>
-            </figcaption>
-          </div>
-        </div>
-      </figure>
-    </div>
+      </figcaption>
+    </figure>
   );
 }
 
@@ -110,45 +73,33 @@ function WebsiteDetailComposition({ variant }: { variant: "projects" | "studio" 
     projects: {
       label: "Projects index",
       title: "Selected work, clearly organised.",
-      images: ["/images/preview-arch-hero.webp", "/images/preview-arch-desert.webp", "/images/preview-arch-interior.webp"],
+      image: "/images/preview-arch-hero.webp",
     },
     studio: {
       label: "Studio page",
       title: "A practice with a point of view.",
-      images: ["/images/preview-arch-interior.webp", "/images/preview-arch-pavilion.webp"],
+      image: "/images/preview-arch-interior.webp",
     },
     responsive: {
       label: "Responsive layout",
       title: "The same composition, every screen.",
-      images: ["/images/preview-arch-desert.webp", "/images/preview-arch-hero.webp"],
+      image: "/images/preview-arch-desert.webp",
     },
   }[variant];
 
   return (
-    <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
-      <div className="flex h-full w-full flex-col overflow-hidden bg-white">
-        <div className="flex items-center gap-2 border-b border-slate-200 bg-[#F8FAFC] px-3.5 py-2.5">
-          <span className="h-2 w-2 rounded-full bg-slate-300" />
-          <span className="h-2 w-2 rounded-full bg-slate-300" />
-          <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.14em] text-slate-500">{config.label}</span>
-        </div>
-        <div className="p-5 sm:p-7">
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#2563EB]">Architecture Studio</p>
-          <p className="mt-2 max-w-[18ch] font-display text-[24px] font-bold leading-[1.08] tracking-[-0.03em] text-slate-950 sm:text-[32px]">
-            {config.title}
-          </p>
-        </div>
-        <div className={`grid flex-1 gap-3 px-5 pb-5 sm:px-7 sm:pb-7 ${config.images.length === 3 ? "grid-cols-3" : "grid-cols-2"}`}>
-          {config.images.map((src, i) => (
-            <div key={src} className="relative min-h-[110px] overflow-hidden rounded-[8px] bg-slate-100">
-              <Image src={src} alt="" fill quality={88} sizes="360px" className="object-cover" />
-              <span className="absolute bottom-2 left-2 rounded bg-white/90 px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-[0.12em] text-slate-700">
-                0{i + 1}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
+    <figure className="relative aspect-[4/3] w-full overflow-hidden">
+      {/* image covers the whole allocated area */}
+      <Image src={config.image} alt="" fill quality={90} sizes="(max-width: 1024px) 96vw, 720px" className="object-cover" />
+      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#0B1526]/70 via-transparent to-[#0B1526]/20" />
+      <span className="absolute left-5 top-5 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-white/90 sm:left-7 sm:top-7">
+        {config.label}
+      </span>
+      <figcaption className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-7">
+        <p className="max-w-[16ch] font-display text-[clamp(1.9rem,4vw,3rem)] font-black leading-[1.02] tracking-[-0.035em]">
+          {config.title}
+        </p>
+      </figcaption>
+    </figure>
   );
 }
