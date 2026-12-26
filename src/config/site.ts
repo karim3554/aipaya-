@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
   tagline: "Digital Development & Creative Technology Agency",
   description:
     "AIPaya designs, engineers, and delivers custom websites, web applications, desktop software, mobile apps, AI business automation, and AI video production for businesses and founders worldwide.",
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@aipaya.com",
   defaultOgImage: "/images/poster-webapp-dev-v2.jpg",
 } as const;
 
