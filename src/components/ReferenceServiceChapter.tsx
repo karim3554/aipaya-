@@ -10,6 +10,8 @@ import { WebsiteBrowserComposition } from "./WebsiteBrowserComposition";
 import { WebAppDashboardComposition } from "./WebAppDashboardComposition";
 import { DesktopAppComposition } from "./DesktopAppComposition";
 import { MobileAppComposition } from "./MobileAppComposition";
+import { AiAutomationComposition } from "./AiAutomationComposition";
+import { AiVideoComposition } from "./AiVideoComposition";
 
 /* Suitable realistic imagery per service — architecture, interfaces, devices,
    operations and studio equipment only. No people, no women, no copied
@@ -139,6 +141,14 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
           <div className="full-bleed-visual">
             <MobileAppComposition variant="hero" />
           </div>
+        ) : service.slug === "ai-business-automation" ? (
+          <div className="full-bleed-visual">
+            <AiAutomationComposition variant="hero" />
+          </div>
+        ) : service.slug === "ai-video-creative-production" ? (
+          <div className="full-bleed-visual">
+            <AiVideoComposition variant="hero" />
+          </div>
         ) : (
         <Tilt3DStage className="full-bleed-visual">
           <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
@@ -179,6 +189,10 @@ export function ReferenceServiceChapter({ service }: { service: ServiceDefinitio
                     <DesktopAppComposition variant="form" />
                   ) : service.slug === "mobile-app-development" ? (
                     <MobileAppComposition variant="form" />
+                  ) : service.slug === "ai-business-automation" ? (
+                    <AiAutomationComposition variant="form" />
+                  ) : service.slug === "ai-video-creative-production" ? (
+                    <AiVideoComposition variant="form" />
                   ) : (
                     /* eslint-disable-next-line @next/next/no-img-element */
                     <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />
