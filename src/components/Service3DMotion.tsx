@@ -248,16 +248,22 @@ export function Fan3DShowcase({
         const targetE = reduced ? 1 : smoothstep(clamp(rawP / 0.72, 0, 1));
         curE += (targetE - curE) * (reduced ? 1 : 0.14);
 
-        const spread = cards.length > 3 ? (vw < 640 ? 13 : vw < 1024 ? 30 : 43) : (vw < 640 ? 22 : vw < 1024 ? 44 : 58);
+        // Full-open geometry: step sized so every card sits beside the next
+        // with a real gap — all cards/titles fully visible, never overlapped.
+        const cardW = cardRefs.current[0]?.offsetWidth ?? 320;
+        const gaps = Math.max(1, cards.length - 1);
+        const fitStep = (Math.min(vw, 1500) - 40 - cardW) / gaps;
+        const step = Math.max(0, Math.min(cardW * 1.06, fitStep));
         cardRefs.current.forEach((cardEl, idx) => {
           if (!cardEl) return;
           const dir = dirs[idx];
-          const x = dir * spread * curE;
-          const ry = dir * (cards.length > 3 ? -11 : -19) * curE;
-          const rz = dir * (cards.length > 3 ? 1.9 : 3.2) * curE;
-          const y = Math.abs(dir) * (cards.length > 3 ? 17 : 26) * curE + (1 - curE) * 14;
+          const mobile = vw < 640;
+          const x = (mobile ? dir * 16 : dir * step) * curE;
+          const ry = dir * (cards.length > 3 ? -7 : -10) * curE;
+          const rz = dir * (cards.length > 3 ? 1.2 : 1.6) * curE;
+          const y = (mobile ? dir * 215 : Math.abs(dir) * (cards.length > 3 ? 17 : 26)) * curE + (1 - curE) * 14;
           const scale = (cards.length > 3 ? 0.94 : 0.92) + 0.06 * curE - Math.abs(dir) * 0.012 * curE;
-          cardEl.style.transform = `translate(-50%, -50%) translateX(${x.toFixed(2)}%) translateY(${y.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+          cardEl.style.transform = `translate(-50%, -50%) translateX(${x.toFixed(1)}px) translateY(${y.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
         });
       }
       rafId = window.requestAnimationFrame(tick);
@@ -302,7 +308,7 @@ export function Fan3DShowcase({
         {/* 3D Perspective Stage */}
         <div
           style={{ perspective: "1600px" }}
-          className="relative my-auto h-[340px] w-full max-w-[1260px] sm:h-[400px] lg:h-[440px]"
+          className="relative my-auto h-[660px] w-full max-w-[1500px] sm:h-[400px] lg:h-[440px]"
         >
           {cards.map((card, idx) => (
             <div
@@ -315,7 +321,7 @@ export function Fan3DShowcase({
                 transform: "translate(-50%, -50%)",
                 transformStyle: "preserve-3d",
               }}
-              className={`absolute top-1/2 left-1/2 flex h-[285px] ${cards.length > 3 ? "w-[185px] sm:w-[235px] lg:w-[272px]" : "w-[240px] sm:w-[330px] lg:w-[390px]"} flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform sm:h-[345px] lg:h-[390px] ${card.bgClass}`}
+              className={`absolute top-1/2 left-1/2 flex h-[205px] sm:h-[345px] ${cards.length > 3 ? "w-[185px] sm:w-[235px] lg:w-[272px]" : "w-[min(82vw,300px)] sm:w-[330px] lg:w-[390px]"} flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform lg:h-[390px] ${card.bgClass}`}
             >
               <div className="relative flex flex-1 flex-col overflow-hidden">
                 {card.content}
