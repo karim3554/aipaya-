@@ -55,6 +55,14 @@ export function ServicePageTemplate({ service }: { service: ServiceDefinition })
       "@type": "BusinessAudience",
       audienceType: service.whoNeedsIt.map((w) => w.title).join(", "),
     },
+    offers: {
+      "@type": "Offer",
+      priceCurrency: "USD",
+      price: service.startingPrice.replace(/[^0-9]/g, ""),
+      description: `${service.startingPrice}. ${service.timelineRange}. ${service.pricingNote}.`,
+      url: `${SITE_URL}/quote`,
+      availability: "https://schema.org/InStock",
+    },
   };
 
   const crumbs = breadcrumbSchema([

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SERVICES } from "@/data/services";
 import { SITE_URL } from "@/config/site";
 
-const LAST_CONTENT_UPDATE = new Date("2026-12-22T00:00:00.000Z");
+const LAST_CONTENT_UPDATE = new Date("2026-12-26T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [

@@ -1,24 +1,30 @@
-# AIPaya (aipaya.com)
+# AIPaya (www.aipaya.com)
 
-> AIPaya is a digital development and creative technology agency serving businesses, entrepreneurs, startups, and organizations in the United States and international markets.
+> AIPaya is a digital development and creative technology agency founded by Akram and built with a team of AI agents. It serves founders, growing companies, business owners, small businesses, and organizations in the United States and international markets. Contact: hello@aipaya.com. Written reply within one business day, no obligation.
 
 ## Core Services
-- [Website Development](https://aipaya.com/services/website-development): Custom business websites, corporate sites, website redesign and modernization, landing pages, e-commerce websites, responsive engineering, and performance optimization.
-- [Web Application Development](https://aipaya.com/services/web-application-development): Custom web applications, SaaS platforms, business dashboards, customer portals, booking and management systems, workflow applications, and API integrations.
-- [Desktop Application Development](https://aipaya.com/services/desktop-application-development): Windows and macOS desktop applications, business management software, internal tools, and offline-capable custom software.
-- [Mobile App Development](https://aipaya.com/services/mobile-app-development): iOS, Android, and cross-platform mobile applications for customer-facing products and internal business operations.
-- [AI & Business Automation](https://aipaya.com/services/ai-business-automation): Custom AI agents, business process automation, grounded customer support assistants, document extraction, workflow orchestration, and API integrations.
-- [AI Video & Creative Production](https://aipaya.com/services/ai-video-creative-production): AI-generated advertising videos, product promotional films, commercial video production, social media video campaigns (16:9, 9:16, 1:1), and brand visuals.
+- [Website Development](https://www.aipaya.com/services/website-development): Custom business websites, corporate sites, website redesign and modernization, landing pages, e-commerce websites, responsive engineering, and performance optimization. Starting from $990, estimated 2 to 4 weeks.
+- [Web Application Development](https://www.aipaya.com/services/web-application-development): Custom web applications, SaaS platforms, business dashboards, customer portals, booking and management systems, workflow applications, and API integrations. Starting from $4,900, estimated 6 to 10 weeks.
+- [Desktop Application Development](https://www.aipaya.com/services/desktop-application-development): Windows and macOS desktop applications, business management software, internal tools, and offline-capable custom software. Starting from $3,900, estimated 6 to 10 weeks.
+- [Mobile App Development](https://www.aipaya.com/services/mobile-app-development): iOS, Android, and cross-platform mobile applications for customer-facing products and internal business operations. Starting from $5,900, estimated 6 to 12 weeks.
+- [AI & Business Automation](https://www.aipaya.com/services/ai-business-automation): Custom AI agents, business process automation, grounded customer support assistants, document extraction, workflow orchestration, and API integrations. Starting from $1,490, estimated 2 to 4 weeks.
+- [AI Video & Creative Production](https://www.aipaya.com/services/ai-video-creative-production): AI-generated advertising videos, product promotional films, commercial video production, social media video campaigns (16:9, 9:16, 1:1), and brand visuals. Starting from $690, estimated 1 to 2 weeks.
 
 ## Engagement & Scoping Guide
-- [Engagement & Scope Overview (Markdown)](https://aipaya.com/engagement.md): Machine-readable summary of AIPaya's engagement model, deliverables, technology foundations, budget ranges, and source code ownership terms.
+- [Engagement & Scope Overview (Markdown)](https://www.aipaya.com/engagement.md): Machine-readable summary of AIPaya's engagement model, deliverables, technology foundations, budget ranges, and source code ownership terms.
 
 ## Key Public Pages
-- [Home](https://aipaya.com/)
-- [Services Overview](https://aipaya.com/services)
-- [About AIPaya](https://aipaya.com/about)
-- [Get a Project Quote](https://aipaya.com/quote)
-- [Contact](https://aipaya.com/contact)
-- [FAQ](https://aipaya.com/faq)
-- [Privacy Policy](https://aipaya.com/privacy-policy)
-- [Terms of Service](https://aipaya.com/terms-of-service)
+- [Home](https://www.aipaya.com/)
+- [Services Overview](https://www.aipaya.com/services)
+- [About AIPaya](https://www.aipaya.com/about)
+- [Get a Project Quote](https://www.aipaya.com/quote)
+- [Contact](https://www.aipaya.com/contact)
+- [FAQ](https://www.aipaya.com/faq)
+- [Privacy Policy](https://www.aipaya.com/privacy-policy)
+- [Terms of Service](https://www.aipaya.com/terms-of-service)
+
+Final investment depends on the written project scope. Clients working with a smaller budget than the published starting prices are welcome to contact AIPaya to discuss a practical starting point.
+
+## Notes
+- Showcase concepts on the site are fictional design concepts, clearly labeled as such. AIPaya does not publish invented client names, testimonials, ratings, or results.
+- Every project starts with a written scope before work begins, and clients receive full ownership of the custom code and deliverables created for their engagement upon agreed completion and payment.

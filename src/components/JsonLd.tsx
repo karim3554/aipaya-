@@ -24,6 +24,17 @@ export function organizationSchema() {
     url: SITE_URL,
     description: SITE_CONFIG.description,
     areaServed: ["US", "Worldwide"],
+    founder: {
+      "@type": "Person",
+      name: "Akram",
+      jobTitle: "Founder",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: SITE_CONFIG.contactEmail,
+      availableLanguage: ["English", "Arabic", "French"],
+    },
     ...(SITE_CONFIG.contactEmail ? { email: SITE_CONFIG.contactEmail } : {}),
     ...(socials.length > 0 ? { sameAs: socials.map((s) => s.href) } : {}),
     knowsAbout: [
