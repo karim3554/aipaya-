@@ -59,6 +59,12 @@ const AUDIENCES = [
   },
   {
     number: "03",
+    icon: Building2,
+    title: "Business owners and small businesses",
+    text: "Local and small business owners who need a professional website, clear online presence, and practical tools that bring in customers and save time.",
+  },
+  {
+    number: "04",
     icon: Users,
     title: "Organizations and teams",
     text: "Operations-heavy teams automating repetitive triage, document handling, internal desktop tools, and multi-system workflows.",
