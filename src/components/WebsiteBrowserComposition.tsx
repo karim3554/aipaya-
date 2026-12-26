@@ -16,16 +16,16 @@ export function WebsiteBrowserComposition({
     <figure
       className={
         variant === "hero"
-          ? "relative aspect-[1445/1088] w-full overflow-hidden"
+          ? "relative aspect-[1448/1086] w-full overflow-hidden"
           : "relative aspect-[4/3] w-full overflow-hidden"
       }
     >
       <Image
-        src="/images/website-development-showcase.png"
-        alt="Modern architecture website showcase with overlapping browser windows"
+        src="/images/website-timeless-villa.png"
+        alt="Timeless Architecture website hero with a modern villa at dusk"
         fill
         priority={variant === "hero"}
-        quality={95}
+        quality={92}
         sizes={variant === "hero" ? "100vw" : "(max-width: 1024px) 96vw, 720px"}
         className="object-cover object-center"
       />
