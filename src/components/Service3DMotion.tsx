@@ -248,7 +248,7 @@ export function Fan3DShowcase({
         const targetE = reduced ? 1 : smoothstep(clamp(rawP / 0.72, 0, 1));
         curE += (targetE - curE) * (reduced ? 1 : 0.14);
 
-        const spread = cards.length > 3 ? (vw < 640 ? 13 : vw < 1024 ? 24 : 31) : (vw < 640 ? 22 : vw < 1024 ? 44 : 58);
+        const spread = cards.length > 3 ? (vw < 640 ? 13 : vw < 1024 ? 30 : 43) : (vw < 640 ? 22 : vw < 1024 ? 44 : 58);
         cardRefs.current.forEach((cardEl, idx) => {
           if (!cardEl) return;
           const dir = dirs[idx];
@@ -315,7 +315,7 @@ export function Fan3DShowcase({
                 transform: "translate(-50%, -50%)",
                 transformStyle: "preserve-3d",
               }}
-              className={`absolute top-1/2 left-1/2 flex h-[285px] ${cards.length > 3 ? "w-[205px] sm:w-[265px] lg:w-[305px]" : "w-[240px] sm:w-[330px] lg:w-[390px]"} flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform sm:h-[345px] lg:h-[390px] ${card.bgClass}`}
+              className={`absolute top-1/2 left-1/2 flex h-[285px] ${cards.length > 3 ? "w-[185px] sm:w-[235px] lg:w-[272px]" : "w-[240px] sm:w-[330px] lg:w-[390px]"} flex-col overflow-hidden rounded-[18px] border border-[#0C1220]/10 shadow-[0_32px_68px_-24px_rgba(12,24,56,0.26)] will-change-transform sm:h-[345px] lg:h-[390px] ${card.bgClass}`}
             >
               <div className="relative flex flex-1 flex-col overflow-hidden">
                 {card.content}
