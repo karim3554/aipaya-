@@ -151,7 +151,7 @@ export function ReferenceServiceChapter({ service, compact = false }: { service:
           </div>
         ) : (
         <Tilt3DStage className="full-bleed-visual">
-          <figure className="relative h-[52svh] min-h-[340px] max-h-[620px] sm:h-[58svh] w-full overflow-hidden">
+          <figure className="relative h-[62svh] min-h-[420px] w-full overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={img.hero} alt={img.alt} className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0C1220]/55 via-transparent to-transparent" />
@@ -196,7 +196,7 @@ export function ReferenceServiceChapter({ service, compact = false }: { service:
                     <AiVideoComposition variant="form" />
                   ) : (
                     /* eslint-disable-next-line @next/next/no-img-element */
-                    <img src={img.forms[i]} alt={form.title} className="aspect-[16/10] w-full object-cover" loading="lazy" />
+                    <img src={img.forms[i]} alt={form.title} className="aspect-[4/3] w-full object-cover" loading="lazy" />
                   )}
                 </figure>
                 <div>
