@@ -1,0 +1,61 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Inquiry {
+  id           String   @id @default(cuid())
+  fullName     String
+  email        String
+  company      String?
+  websiteUrl   String?
+  service      String
+  budget       String
+  timeline     String
+  description  String
+  sourcePage   String   @default("contact")
+  status       String   @default("new")
+  ipHash       String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([service])
+  @@index([status])
+  @@index([createdAt])
+}
+
+model PortfolioProject {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  category     String
+  projectType  String   @default("Independent Concept")
+  summary      String
+  challenge    String
+  solution     String
+  methods      String[]
+  previewImage String
+  liveUrl      String?
+  featured     Boolean  @default(false)
+  published    Boolean  @default(true)
+  sortOrder    Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([category])
+  @@index([published, sortOrder])
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  role         String   @default("admin")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+

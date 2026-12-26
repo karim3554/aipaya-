@@ -1,0 +1,24 @@
+# AIPaya (aipaya.com)
+
+> AIPaya is a digital development and creative technology agency serving businesses, entrepreneurs, startups, and organizations in the United States and international markets.
+
+## Core Services
+- [Website Development](https://aipaya.com/services/website-development): Custom business websites, corporate sites, website redesign and modernization, landing pages, e-commerce websites, responsive engineering, and performance optimization.
+- [Web Application Development](https://aipaya.com/services/web-application-development): Custom web applications, SaaS platforms, business dashboards, customer portals, booking and management systems, workflow applications, and API integrations.
+- [Desktop Application Development](https://aipaya.com/services/desktop-application-development): Windows and macOS desktop applications, business management software, internal tools, and offline-capable custom software.
+- [Mobile App Development](https://aipaya.com/services/mobile-app-development): iOS, Android, and cross-platform mobile applications for customer-facing products and internal business operations.
+- [AI & Business Automation](https://aipaya.com/services/ai-business-automation): Custom AI agents, business process automation, grounded customer support assistants, document extraction, workflow orchestration, and API integrations.
+- [AI Video & Creative Production](https://aipaya.com/services/ai-video-creative-production): AI-generated advertising videos, product promotional films, commercial video production, social media video campaigns (16:9, 9:16, 1:1), and brand visuals.
+
+## Engagement & Scoping Guide
+- [Engagement & Scope Overview (Markdown)](https://aipaya.com/engagement.md): Machine-readable summary of AIPaya's engagement model, deliverables, technology foundations, budget ranges, and source code ownership terms.
+
+## Key Public Pages
+- [Home](https://aipaya.com/)
+- [Services Overview](https://aipaya.com/services)
+- [About AIPaya](https://aipaya.com/about)
+- [Get a Project Quote](https://aipaya.com/quote)
+- [Contact](https://aipaya.com/contact)
+- [FAQ](https://aipaya.com/faq)
+- [Privacy Policy](https://aipaya.com/privacy-policy)
+- [Terms of Service](https://aipaya.com/terms-of-service)
