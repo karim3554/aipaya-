@@ -27,3 +27,6 @@ Final investment depends on the written project scope. Clients working with a sm
 ## Notes
 - Showcase concepts on the site are fictional design concepts, clearly labeled as such. AIPaya does not publish invented client names, testimonials, ratings, or results.
 - Every project starts with a written scope before work begins, and clients receive full ownership of the custom code and deliverables created for their engagement upon agreed completion and payment.
+
+## Insights
+- [How Much Does a Small Business Website Cost in 2026?](https://www.aipaya.com/insights/small-business-website-cost): what drives website pricing, ongoing costs, and questions to ask an agency. AIPaya website development starts at $990, typically 2 to 4 weeks.
