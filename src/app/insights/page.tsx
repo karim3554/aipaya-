@@ -18,6 +18,34 @@ const ARTICLES = [
       "What actually drives the price, what a lead-generating site needs that a brochure site does not, and the questions to ask any agency before you pay.",
     date: "December 27, 2026",
   },
+  {
+    slug: "ai-automation-small-business-start",
+    title: "AI Automation for Small Businesses: Where to Start Without Replacing Your Team",
+    excerpt:
+      "Start with one repetitive task: first replies, follow-ups, or moving data between tools. What to automate first, what to keep human, and how to measure it.",
+    date: "December 28, 2026",
+  },
+  {
+    slug: "website-vs-web-application",
+    title: "Website or Web Application: Which One Does Your Business Actually Need?",
+    excerpt:
+      "If people need to find and contact you, a website. If they need to log in and do work, an application. Signs for each, and why starting smaller often wins.",
+    date: "December 28, 2026",
+  },
+  {
+    slug: "prepare-before-hiring-website-agency",
+    title: "What to Prepare Before Hiring a Website Agency",
+    excerpt:
+      "One goal, real content, examples you like, and one decision maker. The preparation that keeps a website project fast and protects your budget.",
+    date: "December 28, 2026",
+  },
+  {
+    slug: "how-ai-assistants-recommend-businesses",
+    title: "How AI Assistants Choose Which Businesses to Recommend",
+    excerpt:
+      "Assistants recommend businesses they can understand and verify: clear services, audiences, starting prices, and pages answering real questions. No placement is guaranteed.",
+    date: "December 28, 2026",
+  },
 ];
 
 export default function InsightsPage() {
